@@ -2282,6 +2282,15 @@
    "reported": true,
    "title": "Пуховик Burberry"
   },
+  "amahasla:6713:Кроссовки Valentino Garavani Open Skate": {
+   "channel": "amahasla",
+   "detected": "2026-11-28T14:42:06.659949+00:00",
+   "post_id": 6713,
+   "posted": "2026-10-04T12:48:01+00:00",
+   "price": 19990,
+   "reported": false,
+   "title": "Кроссовки Valentino Garavani Open Skate"
+  },
   "amahasla:6715:Кеды Adidas Y-3 Super High": {
    "channel": "amahasla",
    "detected": null,
@@ -3686,6 +3695,15 @@
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
+  "amahasla:7001:Пуховик Polo Ralph Lauren Camo": {
+   "channel": "amahasla",
+   "detected": "2026-11-28T14:42:06.659949+00:00",
+   "post_id": 7001,
+   "posted": "2026-11-09T06:35:07+00:00",
+   "price": 16490,
+   "reported": false,
+   "title": "Пуховик Polo Ralph Lauren Camo"
+  },
   "amahasla:7002:Пуховик Emporio Armani как у FRIENDLY THUG 52 NGG": {
    "channel": "amahasla",
    "detected": null,
@@ -3722,6 +3740,15 @@
    "reported": true,
    "title": "Пуховик Lacoste"
   },
+  "amahasla:7017:Пуховик Nike Sportswear Synthetic-Fill Windrunner \"Stone White\"": {
+   "channel": "amahasla",
+   "detected": "2026-11-28T14:42:06.659949+00:00",
+   "post_id": 7017,
+   "posted": "2026-11-11T06:45:03+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Пуховик Nike Sportswear Synthetic-Fill Windrunner \"Stone White\""
+  },
   "amahasla:7022:Кроссовки Adidas Jeremy Scott x Superstar “Money”": {
    "channel": "amahasla",
    "detected": null,
@@ -3739,6 +3766,15 @@
    "price": 14990,
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
+  },
+  "amahasla:7028:Кеды Adidas Superstar 80s Undefeated x Bape «Blue Camo»": {
+   "channel": "amahasla",
+   "detected": "2026-11-28T14:42:06.659949+00:00",
+   "post_id": 7028,
+   "posted": "2026-11-12T09:27:01+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Кеды Adidas Superstar 80s Undefeated x Bape «Blue Camo»"
   },
   "amahasla:7029:Кроссовки Converse x AMBUSH Chuck 70 High «Fuzzy» in Navy Blue": {
    "channel": "amahasla",
