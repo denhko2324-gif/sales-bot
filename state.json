@@ -11,7 +11,7 @@
   "gekonstore"
  ],
  "init_sold": true,
- "last_report_day": "2026-11-27",
+ "last_report_day": "2026-11-28",
  "offset": 238070937,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -3170,7 +3170,7 @@
    "post_id": 6897,
    "posted": "2026-10-26T08:59:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Calvin Klein cK Glossy"
   },
   "amahasla:6900:Пуховик Armani Exchange": {
@@ -3566,7 +3566,7 @@
    "post_id": 6977,
    "posted": "2026-11-06T09:11:01+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Calvin Klein cK"
   },
   "amahasla:6978:Пуховик Armani Exchange Icon Period": {
@@ -3584,7 +3584,7 @@
    "post_id": 6980,
    "posted": "2026-11-06T12:55:07+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Raw G-Star"
   },
   "amahasla:6983:Пуховик Emporio Armani Glossy": {
@@ -3980,7 +3980,7 @@
    "post_id": 7108,
    "posted": "2026-11-21T16:43:25+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo"
   },
   "amahasla:7109:Бомбер Diesel W-Burkisk Alaska": {
@@ -4043,7 +4043,7 @@
    "post_id": 7123,
    "posted": "2026-11-23T15:17:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess By Marciano Alaska"
   },
   "amahasla:7125:Поло Dolce & Gabbana D&G": {
@@ -6599,7 +6599,7 @@
    "post_id": 21548,
    "posted": "2026-11-23T15:05:42+00:00",
    "price": 14000,
-   "reported": false,
+   "reported": true,
    "title": "Рубашка Tornado Mart Flowers"
   },
   "rusclothing:21604:Футболка с трахающимися жирафами Dolce Gabbana": {
