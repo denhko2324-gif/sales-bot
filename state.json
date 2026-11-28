@@ -6655,6 +6655,15 @@
    "price": 14500,
    "reported": true,
    "title": "Хайтопы Giuseppe Zanotti Black"
+  },
+  "rusclothing:21703:Хайтопы Giuseppe Zanotti": {
+   "channel": "rusclothing",
+   "detected": "2026-11-28T21:58:54.919186+00:00",
+   "post_id": 21703,
+   "posted": "2026-11-28T17:20:22+00:00",
+   "price": 13500,
+   "reported": false,
+   "title": "Хайтопы Giuseppe Zanotti"
   }
  }
 }
