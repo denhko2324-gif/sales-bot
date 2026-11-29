@@ -11,7 +11,7 @@
   "gekonstore"
  ],
  "init_sold": true,
- "last_report_day": "2026-11-28",
+ "last_report_day": "2026-11-29",
  "offset": 238070937,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2288,7 +2288,7 @@
    "post_id": 6713,
    "posted": "2026-10-04T12:48:01+00:00",
    "price": 19990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Valentino Garavani Open Skate"
   },
   "amahasla:6715:Кеды Adidas Y-3 Super High": {
@@ -2882,7 +2882,7 @@
    "post_id": 6831,
    "posted": "2026-10-17T16:31:33+00:00",
    "price": 10490,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Jordan"
   },
   "amahasla:6832:Свитшот Stone Island": {
@@ -3710,7 +3710,7 @@
    "post_id": 7001,
    "posted": "2026-11-09T06:35:07+00:00",
    "price": 16490,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Polo Ralph Lauren Camo"
   },
   "amahasla:7002:Пуховик Emporio Armani как у FRIENDLY THUG 52 NGG": {
@@ -3737,7 +3737,7 @@
    "post_id": 7009,
    "posted": "2026-11-10T09:10:07+00:00",
    "price": 14990,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Adidas Y-3 Yohji Pro High-Top"
   },
   "amahasla:7010:Бомбер Diesel W-Burkisk Alaska": {
@@ -3764,7 +3764,7 @@
    "post_id": 7017,
    "posted": "2026-11-11T06:45:03+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Nike Sportswear Synthetic-Fill Windrunner \"Stone White\""
   },
   "amahasla:7022:Кроссовки Adidas Jeremy Scott x Superstar “Money”": {
@@ -3791,7 +3791,7 @@
    "post_id": 7028,
    "posted": "2026-11-12T09:27:01+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Adidas Superstar 80s Undefeated x Bape «Blue Camo»"
   },
   "amahasla:7029:Кроссовки Converse x AMBUSH Chuck 70 High «Fuzzy» in Navy Blue": {
@@ -3935,7 +3935,7 @@
    "post_id": 7085,
    "posted": "2026-11-18T16:30:55+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Зип-Худи Diesel"
   },
   "amahasla:7087:Пуховик Diesel": {
@@ -4133,7 +4133,7 @@
    "post_id": 7148,
    "posted": "2026-11-25T11:16:01+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Armani Exchange Icon Period"
   },
   "amahasla:7151:Зип-Худи C.P. Company": {
@@ -4151,7 +4151,7 @@
    "post_id": 7157,
    "posted": "2026-11-26T12:52:01+00:00",
    "price": 12490,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:7158:Худи Marcelo Burlon": {
@@ -4160,7 +4160,7 @@
    "post_id": 7158,
    "posted": "2026-11-26T14:29:01+00:00",
    "price": 7290,
-   "reported": false,
+   "reported": true,
    "title": "Худи Marcelo Burlon"
   },
   "amahasla:7160:Свитшот Stone Island": {
@@ -4178,7 +4178,7 @@
    "post_id": 7165,
    "posted": "2026-11-27T13:39:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:7168:Пуховик Calvin Klein cK Glossy": {
@@ -4187,7 +4187,7 @@
    "post_id": 7168,
    "posted": "2026-11-27T16:45:33+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Calvin Klein cK Glossy"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -5528,7 +5528,7 @@
    "post_id": 3527,
    "posted": "2026-05-05T09:12:42+00:00",
    "price": 4300,
-   "reported": false,
+   "reported": true,
    "title": "Поло Polo Ralph Lauren Las Vegas"
   },
   "gekonstore:3529:Поло Polo Ralph Lauren Miami": {
@@ -6293,7 +6293,7 @@
    "post_id": 3762,
    "posted": "2026-09-30T17:02:41+00:00",
    "price": 8500,
-   "reported": false,
+   "reported": true,
    "title": "Худи Polo Ralph Lauren Espana"
   },
   "gekonstore:3766:Maison margiela replica": {
@@ -6347,7 +6347,7 @@
    "post_id": 3830,
    "posted": "2026-11-02T09:00:56+00:00",
    "price": 14500,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Polo ralph lauren"
   },
   "gekonstore:3834:Худи Polo ralph lauren France": {
@@ -6392,7 +6392,7 @@
    "post_id": 3875,
    "posted": "2026-11-12T14:30:01+00:00",
    "price": 13500,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Polo ralph lauren"
   },
   "gekonstore:3880:Пуховик Polo ralph lauren USA": {
@@ -6419,7 +6419,7 @@
    "post_id": 3905,
    "posted": "2026-11-27T09:08:52+00:00",
    "price": 27000,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela replica burgundy"
   },
   "rusclothing:20687:Хайтопы Giuseppe Zanotti": {
@@ -6779,7 +6779,7 @@
    "post_id": 21703,
    "posted": "2026-11-28T17:20:22+00:00",
    "price": 13500,
-   "reported": false,
+   "reported": true,
    "title": "Хайтопы Giuseppe Zanotti"
   }
  }
