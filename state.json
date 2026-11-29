@@ -2876,6 +2876,15 @@
    "reported": true,
    "title": "Худи Stone Island"
   },
+  "amahasla:6831:Пуховик Jordan": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 6831,
+   "posted": "2026-10-17T16:31:33+00:00",
+   "price": 10490,
+   "reported": false,
+   "title": "Пуховик Jordan"
+  },
   "amahasla:6832:Свитшот Stone Island": {
    "channel": "amahasla",
    "detected": null,
@@ -3722,6 +3731,15 @@
    "reported": true,
    "title": "Пуховик Dolce & Gabbana D&G"
   },
+  "amahasla:7009:Кеды Adidas Y-3 Yohji Pro High-Top": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 7009,
+   "posted": "2026-11-10T09:10:07+00:00",
+   "price": 14990,
+   "reported": false,
+   "title": "Кеды Adidas Y-3 Yohji Pro High-Top"
+  },
   "amahasla:7010:Бомбер Diesel W-Burkisk Alaska": {
    "channel": "amahasla",
    "detected": null,
@@ -3910,6 +3928,15 @@
    "price": 29990,
    "reported": true,
    "title": "Пуховик Dolce & Gabbana D&G Alaska"
+  },
+  "amahasla:7085:Зип-Худи Diesel": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 7085,
+   "posted": "2026-11-18T16:30:55+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Зип-Худи Diesel"
   },
   "amahasla:7087:Пуховик Diesel": {
    "channel": "amahasla",
@@ -4100,6 +4127,15 @@
    "reported": true,
    "title": "Зип-Худи Dolce & Gabbana D&G"
   },
+  "amahasla:7148:Пуховик Armani Exchange Icon Period": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 7148,
+   "posted": "2026-11-25T11:16:01+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Пуховик Armani Exchange Icon Period"
+  },
   "amahasla:7151:Зип-Худи C.P. Company": {
    "channel": "amahasla",
    "detected": null,
@@ -4109,6 +4145,24 @@
    "reported": true,
    "title": "Зип-Худи C.P. Company"
   },
+  "amahasla:7157:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 7157,
+   "posted": "2026-11-26T12:52:01+00:00",
+   "price": 12490,
+   "reported": false,
+   "title": "Свитшот Stone Island"
+  },
+  "amahasla:7158:Худи Marcelo Burlon": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 7158,
+   "posted": "2026-11-26T14:29:01+00:00",
+   "price": 7290,
+   "reported": false,
+   "title": "Худи Marcelo Burlon"
+  },
   "amahasla:7160:Свитшот Stone Island": {
    "channel": "amahasla",
    "detected": "2026-11-27T08:10:18.158156+00:00",
@@ -4117,6 +4171,24 @@
    "price": 13490,
    "reported": true,
    "title": "Свитшот Stone Island"
+  },
+  "amahasla:7165:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 7165,
+   "posted": "2026-11-27T13:39:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Свитшот Stone Island"
+  },
+  "amahasla:7168:Пуховик Calvin Klein cK Glossy": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T00:07:38.927562+00:00",
+   "post_id": 7168,
+   "posted": "2026-11-27T16:45:33+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Пуховик Calvin Klein cK Glossy"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
