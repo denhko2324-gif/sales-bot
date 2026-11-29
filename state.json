@@ -1967,6 +1967,15 @@
    "reported": true,
    "title": "Кроссовки Nike Air Force 1 Independence Day"
   },
+  "amahasla:6650:Кроссовки Billie Eilish x Nike Air Force 1 '07 SP \"Sequoia\"": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T23:30:07.524791+00:00",
+   "post_id": 6650,
+   "posted": "2026-09-27T16:03:02+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 '07 SP \"Sequoia\""
+  },
   "amahasla:6651:Кроссовки Nike Air Force 1 Mid Off-White": {
    "channel": "amahasla",
    "detected": null,
@@ -3722,6 +3731,15 @@
    "reported": true,
    "title": "Пуховик Emporio Armani как у FRIENDLY THUG 52 NGG"
   },
+  "amahasla:7005:Пуховик Diesel": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T23:30:07.524791+00:00",
+   "post_id": 7005,
+   "posted": "2026-11-09T13:35:05+00:00",
+   "price": 13990,
+   "reported": false,
+   "title": "Пуховик Diesel"
+  },
   "amahasla:7006:Пуховик Dolce & Gabbana D&G": {
    "channel": "amahasla",
    "detected": null,
@@ -3937,6 +3955,15 @@
    "price": 9990,
    "reported": true,
    "title": "Зип-Худи Diesel"
+  },
+  "amahasla:7086:Пуховик Jordan": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T23:30:07.524791+00:00",
+   "post_id": 7086,
+   "posted": "2026-11-19T07:20:03+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Пуховик Jordan"
   },
   "amahasla:7087:Пуховик Diesel": {
    "channel": "amahasla",
@@ -4189,6 +4216,24 @@
    "price": 10990,
    "reported": true,
    "title": "Пуховик Calvin Klein cK Glossy"
+  },
+  "amahasla:7177:Пуховик Diesel W-Rolf-NW Polygiene ViralOff®": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T23:30:07.524791+00:00",
+   "post_id": 7177,
+   "posted": "2026-11-29T09:55:06+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Пуховик Diesel W-Rolf-NW Polygiene ViralOff®"
+  },
+  "amahasla:7183:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-11-29T23:30:07.524791+00:00",
+   "post_id": 7183,
+   "posted": "2026-11-29T16:29:00+00:00",
+   "price": 14990,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
