@@ -11,7 +11,7 @@
   "gekonstore"
  ],
  "init_sold": true,
- "last_report_day": "2026-11-29",
+ "last_report_day": "2026-11-30",
  "offset": 238070937,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -1973,7 +1973,7 @@
    "post_id": 6650,
    "posted": "2026-09-27T16:03:02+00:00",
    "price": 8490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 '07 SP \"Sequoia\""
   },
   "amahasla:6651:Кроссовки Nike Air Force 1 Mid Off-White": {
@@ -3737,7 +3737,7 @@
    "post_id": 7005,
    "posted": "2026-11-09T13:35:05+00:00",
    "price": 13990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Diesel"
   },
   "amahasla:7006:Пуховик Dolce & Gabbana D&G": {
@@ -3935,7 +3935,7 @@
    "post_id": 7078,
    "posted": "2026-11-18T07:55:04+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Adidas Originals Down Regen"
   },
   "amahasla:7080:Зип-Худи Diesel": {
@@ -3971,7 +3971,7 @@
    "post_id": 7086,
    "posted": "2026-11-19T07:20:03+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Jordan"
   },
   "amahasla:7087:Пуховик Diesel": {
@@ -4232,7 +4232,7 @@
    "post_id": 7177,
    "posted": "2026-11-29T09:55:06+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Diesel W-Rolf-NW Polygiene ViralOff®"
   },
   "amahasla:7182:Пуховик True Religion": {
@@ -4241,7 +4241,7 @@
    "post_id": 7182,
    "posted": "2026-11-29T14:42:14+00:00",
    "price": 13990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик True Religion"
   },
   "amahasla:7183:Бомбер Diesel W-Burkisk Alaska": {
@@ -4250,7 +4250,7 @@
    "post_id": 7183,
    "posted": "2026-11-29T16:29:00+00:00",
    "price": 14990,
-   "reported": false,
+   "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
