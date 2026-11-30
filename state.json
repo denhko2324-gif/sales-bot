@@ -6847,6 +6847,15 @@
    "reported": true,
    "title": "Сумка Ne-Net"
   },
+  "rusclothing:21510:Adidas Samba Лужники 2018": {
+   "channel": "rusclothing",
+   "detected": "2026-11-30T20:39:03.437182+00:00",
+   "post_id": 21510,
+   "posted": "2026-11-21T13:48:16+00:00",
+   "price": 20000,
+   "reported": false,
+   "title": "Adidas Samba Лужники 2018"
+  },
   "rusclothing:21548:Рубашка Tornado Mart Flowers": {
    "channel": "rusclothing",
    "detected": "2026-11-28T11:17:39.702752+00:00",
