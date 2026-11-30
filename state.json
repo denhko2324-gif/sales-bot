@@ -2,17 +2,19 @@
  "channels": [
   "rusclothing",
   "amahasla",
-  "gekonstore"
+  "gekonstore",
+  "passageekb"
  ],
  "init": false,
  "init_channels": [
   "rusclothing",
   "amahasla",
-  "gekonstore"
+  "gekonstore",
+  "passageekb"
  ],
  "init_sold": true,
  "last_report_day": "2026-11-30",
- "offset": 238070937,
+ "offset": 238070938,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
    "detected": null,
@@ -6484,6 +6486,15 @@
    "price": 27000,
    "reported": true,
    "title": "Maison margiela replica burgundy"
+  },
+  "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
+   "channel": "passageekb",
+   "detected": null,
+   "post_id": 2397,
+   "posted": "2025-07-08T11:41:44+00:00",
+   "price": null,
+   "reported": true,
+   "title": "Решили больше не писать SOLD после продажи товара, чтобы не засорять канал"
   },
   "rusclothing:20687:Хайтопы Giuseppe Zanotti": {
    "channel": "rusclothing",
