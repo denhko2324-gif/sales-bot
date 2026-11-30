@@ -4687,6 +4687,15 @@
    "reported": true,
    "title": "Лонгслив Raf simons drugs"
   },
+  "gekonstore:3173:Кеды Maison Margiela replica paint": {
+   "channel": "gekonstore",
+   "detected": "2026-11-30T16:51:04.052885+00:00",
+   "post_id": 3173,
+   "posted": "2025-11-16T15:35:34+00:00",
+   "price": 14750,
+   "reported": false,
+   "title": "Кеды Maison Margiela replica paint"
+  },
   "gekonstore:3174:Кеды Maison Margiela replica paint": {
    "channel": "gekonstore",
    "detected": null,
@@ -5569,6 +5578,15 @@
    "reported": true,
    "title": "Поло Givenchy stars"
   },
+  "gekonstore:3520:Maison margiela replica": {
+   "channel": "gekonstore",
+   "detected": "2026-11-30T16:51:04.052885+00:00",
+   "post_id": 3520,
+   "posted": "2026-05-04T06:01:45+00:00",
+   "price": 14000,
+   "reported": false,
+   "title": "Maison margiela replica"
+  },
   "gekonstore:3521:Футболка Givenchy stars": {
    "channel": "gekonstore",
    "detected": null,
@@ -6307,6 +6325,15 @@
    "reported": true,
    "title": "Maison margiela evolution"
   },
+  "gekonstore:3746:Maison margiela replica": {
+   "channel": "gekonstore",
+   "detected": "2026-11-30T16:51:04.052885+00:00",
+   "post_id": 3746,
+   "posted": "2026-09-26T09:00:43+00:00",
+   "price": 16000,
+   "reported": false,
+   "title": "Maison margiela replica"
+  },
   "gekonstore:3748:Balenciaga arena low": {
    "channel": "gekonstore",
    "detected": null,
@@ -6855,6 +6882,15 @@
    "price": 13500,
    "reported": true,
    "title": "Хайтопы Giuseppe Zanotti"
+  },
+  "rusclothing:21745:Шапка Balmain H&M": {
+   "channel": "rusclothing",
+   "detected": "2026-11-30T16:51:04.052885+00:00",
+   "post_id": 21745,
+   "posted": "2026-11-30T14:35:59+00:00",
+   "price": 4500,
+   "reported": false,
+   "title": "Шапка Balmain H&M"
   }
  }
 }
