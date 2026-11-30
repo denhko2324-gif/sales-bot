@@ -1087,6 +1087,15 @@
    "reported": true,
    "title": "Кроссовки Nike x Undercover Air Force 1 Low SP"
   },
+  "amahasla:6458:Cinzia Araia High-Top Unique": {
+   "channel": "amahasla",
+   "detected": "2026-11-30T21:32:43.805430+00:00",
+   "post_id": 6458,
+   "posted": "2026-08-26T08:43:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Cinzia Araia High-Top Unique"
+  },
   "amahasla:6459:Кроссовки END. x Mastermind Japan x Vans Sk8-Hi White": {
    "channel": "amahasla",
    "detected": null,
@@ -3778,6 +3787,15 @@
    "reported": true,
    "title": "Пуховик Lacoste"
   },
+  "amahasla:7015:Кроссовки Nike Air Force 1 Mid Off-White": {
+   "channel": "amahasla",
+   "detected": "2026-11-30T21:32:43.805430+00:00",
+   "post_id": 7015,
+   "posted": "2026-11-10T13:45:07+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Кроссовки Nike Air Force 1 Mid Off-White"
+  },
   "amahasla:7017:Пуховик Nike Sportswear Synthetic-Fill Windrunner \"Stone White\"": {
    "channel": "amahasla",
    "detected": "2026-11-28T14:42:06.659949+00:00",
@@ -3894,6 +3912,15 @@
    "price": 20990,
    "reported": true,
    "title": "Пуховик Emporio Armani как у Friendly Thug 52 NGG"
+  },
+  "amahasla:7057:Пуховик Calvin Klein Jeans": {
+   "channel": "amahasla",
+   "detected": "2026-11-30T21:32:43.805430+00:00",
+   "post_id": 7057,
+   "posted": "2026-11-16T06:50:03+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Пуховик Calvin Klein Jeans"
   },
   "amahasla:7062:Пуховик GU x Undercover": {
    "channel": "amahasla",
