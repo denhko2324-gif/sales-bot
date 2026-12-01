@@ -13,7 +13,7 @@
   "passageekb"
  ],
  "init_sold": true,
- "last_report_day": "2026-11-30",
+ "last_report_day": "2026-12-01",
  "offset": 238070938,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -1093,7 +1093,7 @@
    "post_id": 6458,
    "posted": "2026-08-26T08:43:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Cinzia Araia High-Top Unique"
   },
   "amahasla:6459:Кроссовки END. x Mastermind Japan x Vans Sk8-Hi White": {
@@ -2182,7 +2182,7 @@
    "post_id": 6693,
    "posted": "2026-10-02T10:44:15+00:00",
    "price": 20990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Emporio Armani как у Friendly Thug 52 NGG"
   },
   "amahasla:6694:Кроссовки Valentino Garavani Open Skate": {
@@ -3685,7 +3685,7 @@
    "post_id": 6992,
    "posted": "2026-11-08T06:35:03+00:00",
    "price": 17990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Emporio Armani"
   },
   "amahasla:6994:Пуховик Polo Ralph Lauren Suisse": {
@@ -3811,7 +3811,7 @@
    "post_id": 7015,
    "posted": "2026-11-10T13:45:07+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Nike Air Force 1 Mid Off-White"
   },
   "amahasla:7017:Пуховик Nike Sportswear Synthetic-Fill Windrunner \"Stone White\"": {
@@ -3937,7 +3937,7 @@
    "post_id": 7057,
    "posted": "2026-11-16T06:50:03+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Calvin Klein Jeans"
   },
   "amahasla:7062:Пуховик GU x Undercover": {
@@ -4738,7 +4738,7 @@
    "post_id": 3173,
    "posted": "2025-11-16T15:35:34+00:00",
    "price": 14750,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Maison Margiela replica paint"
   },
   "gekonstore:3174:Кеды Maison Margiela replica paint": {
@@ -5575,7 +5575,7 @@
    "post_id": 3494,
    "posted": "2026-04-03T15:04:29+00:00",
    "price": 18500,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela replica paint"
   },
   "gekonstore:3496:Maison margiela replica": {
@@ -5638,7 +5638,7 @@
    "post_id": 3520,
    "posted": "2026-05-04T06:01:45+00:00",
    "price": 14000,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela replica"
   },
   "gekonstore:3521:Футболка Givenchy stars": {
@@ -6385,7 +6385,7 @@
    "post_id": 3746,
    "posted": "2026-09-26T09:00:43+00:00",
    "price": 16000,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela replica"
   },
   "gekonstore:3748:Balenciaga arena low": {
@@ -6574,7 +6574,7 @@
    "post_id": 3915,
    "posted": "2026-12-01T09:05:28+00:00",
    "price": 42000,
-   "reported": false,
+   "reported": true,
    "title": "Кожаная куртка C.P. Company"
   },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
@@ -6916,7 +6916,7 @@
    "post_id": 21510,
    "posted": "2026-11-21T13:48:16+00:00",
    "price": 20000,
-   "reported": false,
+   "reported": true,
    "title": "Adidas Samba Лужники 2018"
   },
   "rusclothing:21548:Рубашка Tornado Mart Flowers": {
@@ -6961,7 +6961,7 @@
    "post_id": 21745,
    "posted": "2026-11-30T14:35:59+00:00",
    "price": 4500,
-   "reported": false,
+   "reported": true,
    "title": "Шапка Balmain H&M"
   }
  }
