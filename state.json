@@ -2176,6 +2176,15 @@
    "reported": true,
    "title": "Кроссовки Nike Air Force 1 Mid Off-White"
   },
+  "amahasla:6693:Пуховик Emporio Armani как у Friendly Thug 52 NGG": {
+   "channel": "amahasla",
+   "detected": "2026-12-01T11:48:11.075916+00:00",
+   "post_id": 6693,
+   "posted": "2026-10-02T10:44:15+00:00",
+   "price": 20990,
+   "reported": false,
+   "title": "Пуховик Emporio Armani как у Friendly Thug 52 NGG"
+  },
   "amahasla:6694:Кроссовки Valentino Garavani Open Skate": {
    "channel": "amahasla",
    "detected": null,
@@ -3669,6 +3678,15 @@
    "price": 12990,
    "reported": true,
    "title": "Пуховик Calvin Klein cK"
+  },
+  "amahasla:6992:Пуховик Emporio Armani": {
+   "channel": "amahasla",
+   "detected": "2026-12-01T11:48:11.075916+00:00",
+   "post_id": 6992,
+   "posted": "2026-11-08T06:35:03+00:00",
+   "price": 17990,
+   "reported": false,
+   "title": "Пуховик Emporio Armani"
   },
   "amahasla:6994:Пуховик Polo Ralph Lauren Suisse": {
    "channel": "amahasla",
