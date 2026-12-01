@@ -6972,6 +6972,15 @@
    "price": 10000,
    "reported": false,
    "title": "Хайтопы Prada Zip"
+  },
+  "rusclothing:21776:Converse ERX 260 The Soloist": {
+   "channel": "rusclothing",
+   "detected": "2026-12-01T17:41:08.080243+00:00",
+   "post_id": 21776,
+   "posted": "2026-12-01T13:35:10+00:00",
+   "price": 38000,
+   "reported": false,
+   "title": "Converse ERX 260 The Soloist"
   }
  }
 }
