@@ -6963,6 +6963,15 @@
    "price": 4500,
    "reported": true,
    "title": "Шапка Balmain H&M"
+  },
+  "rusclothing:21760:Хайтопы Prada Zip": {
+   "channel": "rusclothing",
+   "detected": "2026-12-01T15:54:16.882971+00:00",
+   "post_id": 21760,
+   "posted": "2026-12-01T07:35:19+00:00",
+   "price": 10000,
+   "reported": false,
+   "title": "Хайтопы Prada Zip"
   }
  }
 }
