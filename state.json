@@ -3058,6 +3058,15 @@
    "reported": true,
    "title": "Cinzia Araia Zipped High-Top Socks"
   },
+  "amahasla:6856:Кеды Giuseppe Zanotti Black Leather High-Top": {
+   "channel": "amahasla",
+   "detected": "2026-12-01T23:17:41.610798+00:00",
+   "post_id": 6856,
+   "posted": "2026-10-21T06:36:01+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Кеды Giuseppe Zanotti Black Leather High-Top"
+  },
   "amahasla:6857:Кроссовки END. x Mastermind Japan x Vans Sk8-Hi White": {
    "channel": "amahasla",
    "detected": null,
@@ -4272,6 +4281,15 @@
    "price": 10990,
    "reported": true,
    "title": "Пуховик Calvin Klein cK Glossy"
+  },
+  "amahasla:7174:Пуховик Polo Ralph Lauren Camo": {
+   "channel": "amahasla",
+   "detected": "2026-12-01T23:17:41.610798+00:00",
+   "post_id": 7174,
+   "posted": "2026-11-28T16:15:09+00:00",
+   "price": 13490,
+   "reported": false,
+   "title": "Пуховик Polo Ralph Lauren Camo"
   },
   "amahasla:7177:Пуховик Diesel W-Rolf-NW Polygiene ViralOff®": {
    "channel": "amahasla",
