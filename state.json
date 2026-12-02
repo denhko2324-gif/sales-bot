@@ -13,7 +13,7 @@
   "passageekb"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-01",
+ "last_report_day": "2026-12-02",
  "offset": 238070938,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -3064,7 +3064,7 @@
    "post_id": 6856,
    "posted": "2026-10-21T06:36:01+00:00",
    "price": 11490,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Giuseppe Zanotti Black Leather High-Top"
   },
   "amahasla:6857:Кроссовки END. x Mastermind Japan x Vans Sk8-Hi White": {
@@ -4288,7 +4288,7 @@
    "post_id": 7174,
    "posted": "2026-11-28T16:15:09+00:00",
    "price": 13490,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Polo Ralph Lauren Camo"
   },
   "amahasla:7177:Пуховик Diesel W-Rolf-NW Polygiene ViralOff®": {
@@ -4324,7 +4324,7 @@
    "post_id": 7192,
    "posted": "2026-12-01T10:49:15+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Рюкзак Kenzo Paris Eye Buckle"
   },
   "amahasla:7197:Пуховик Emporio Armani": {
@@ -4333,7 +4333,7 @@
    "post_id": 7197,
    "posted": "2026-12-01T16:51:01+00:00",
    "price": 14990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Emporio Armani"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -7006,7 +7006,7 @@
    "post_id": 21760,
    "posted": "2026-12-01T07:35:19+00:00",
    "price": 10000,
-   "reported": false,
+   "reported": true,
    "title": "Хайтопы Prada Zip"
   },
   "rusclothing:21776:Converse ERX 260 The Soloist": {
@@ -7015,7 +7015,7 @@
    "post_id": 21776,
    "posted": "2026-12-01T13:35:10+00:00",
    "price": 38000,
-   "reported": false,
+   "reported": true,
    "title": "Converse ERX 260 The Soloist"
   },
   "rusclothing:21811:Хайтопы Dsquared Strap FW13": {
@@ -7024,7 +7024,7 @@
    "post_id": 21811,
    "posted": "2026-12-01T17:59:07+00:00",
    "price": 27000,
-   "reported": false,
+   "reported": true,
    "title": "Хайтопы Dsquared Strap FW13"
   }
  }
