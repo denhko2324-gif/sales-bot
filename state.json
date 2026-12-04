@@ -7152,6 +7152,15 @@
    "price": 27000,
    "reported": true,
    "title": "Хайтопы Dsquared Strap FW13"
+  },
+  "rusclothing:22005:Сумка Number Nine Eastpak": {
+   "channel": "rusclothing",
+   "detected": "2026-12-04T18:23:54.579366+00:00",
+   "post_id": 22005,
+   "posted": "2026-12-04T17:40:32+00:00",
+   "price": 8000,
+   "reported": false,
+   "title": "Сумка Number Nine Eastpak"
   }
  }
 }
