@@ -4309,6 +4309,15 @@
    "reported": true,
    "title": "Зип-Худи C.P. Company"
   },
+  "amahasla:7154:Худи Dolce & Gabbana": {
+   "channel": "amahasla",
+   "detected": "2026-12-04T23:10:05.134346+00:00",
+   "post_id": 7154,
+   "posted": "2026-11-26T08:05:10+00:00",
+   "price": 7490,
+   "reported": false,
+   "title": "Худи Dolce & Gabbana"
+  },
   "amahasla:7157:Свитшот Stone Island": {
    "channel": "amahasla",
    "detected": "2026-11-29T00:07:38.927562+00:00",
