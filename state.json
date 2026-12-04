@@ -1897,6 +1897,15 @@
    "reported": true,
    "title": "Пуховик Diesel Alaska"
   },
+  "amahasla:6623:Штаны Palm Angels": {
+   "channel": "amahasla",
+   "detected": "2026-12-04T22:13:28.054852+00:00",
+   "post_id": 6623,
+   "posted": "2026-09-24T11:27:01+00:00",
+   "price": 7490,
+   "reported": false,
+   "title": "Штаны Palm Angels"
+  },
   "amahasla:6624:Зип-Худи Stone Island": {
    "channel": "amahasla",
    "detected": null,
@@ -3868,6 +3877,15 @@
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
+  "amahasla:7027:Кроссовки Givenchy Men’s Wing Leather High-Top": {
+   "channel": "amahasla",
+   "detected": "2026-12-04T22:13:28.054852+00:00",
+   "post_id": 7027,
+   "posted": "2026-11-12T06:40:06+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Кроссовки Givenchy Men’s Wing Leather High-Top"
+  },
   "amahasla:7028:Кеды Adidas Superstar 80s Undefeated x Bape «Blue Camo»": {
    "channel": "amahasla",
    "detected": "2026-11-28T14:42:06.659949+00:00",
@@ -4345,6 +4363,15 @@
    "reported": true,
    "title": "Пуховик Calvin Klein cK Glossy"
   },
+  "amahasla:7169:Пуховик Raw G-Star": {
+   "channel": "amahasla",
+   "detected": "2026-12-04T22:13:28.054852+00:00",
+   "post_id": 7169,
+   "posted": "2026-11-27T17:43:01+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "Пуховик Raw G-Star"
+  },
   "amahasla:7174:Пуховик Polo Ralph Lauren Camo": {
    "channel": "amahasla",
    "detected": "2026-12-01T23:17:41.610798+00:00",
@@ -4425,6 +4452,33 @@
    "price": 14990,
    "reported": true,
    "title": "Пуховик Guess Shiny Glossy"
+  },
+  "amahasla:7206:Пуховик Galliano": {
+   "channel": "amahasla",
+   "detected": "2026-12-04T22:13:28.054852+00:00",
+   "post_id": 7206,
+   "posted": "2026-12-02T17:25:05+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Пуховик Galliano"
+  },
+  "amahasla:7218:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-04T22:13:28.054852+00:00",
+   "post_id": 7218,
+   "posted": "2026-12-04T09:01:01+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
+  "amahasla:7222:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-04T22:13:28.054852+00:00",
+   "post_id": 7222,
+   "posted": "2026-12-04T13:30:34+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
