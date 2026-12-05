@@ -5002,6 +5002,15 @@
    "reported": true,
    "title": "Жилетка Polo ralph lauren"
   },
+  "gekonstore:3200:Зип олимпийка Polo ralph lauren Norway": {
+   "channel": "gekonstore",
+   "detected": "2026-12-05T16:45:12.234434+00:00",
+   "post_id": 3200,
+   "posted": "2025-11-29T12:05:23+00:00",
+   "price": 6500,
+   "reported": false,
+   "title": "Зип олимпийка Polo ralph lauren Norway"
+  },
   "gekonstore:3202:Футболка Denim & Supply ralph lauren usa flag": {
    "channel": "gekonstore",
    "detected": null,
