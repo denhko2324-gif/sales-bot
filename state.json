@@ -3202,6 +3202,15 @@
    "reported": true,
    "title": "9"
   },
+  "amahasla:6887:Кеды Vivienne Westwood Plimsoll Low-Top": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T03:19:32.930058+00:00",
+   "post_id": 6887,
+   "posted": "2026-10-24T13:59:01+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Кеды Vivienne Westwood Plimsoll Low-Top"
+  },
   "amahasla:6890:Кроссовки Nike Air Force 1 Mid Off-White": {
    "channel": "amahasla",
    "detected": null,
@@ -4138,6 +4147,15 @@
    "reported": true,
    "title": "Пуховик Polo Ralph Lauren Suisse"
   },
+  "amahasla:7098:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T03:19:32.930058+00:00",
+   "post_id": 7098,
+   "posted": "2026-11-20T13:20:08+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
+  },
   "amahasla:7099:Худи Гоша Рубчинский Флаги": {
    "channel": "amahasla",
    "detected": null,
@@ -4470,6 +4488,15 @@
    "price": 12990,
    "reported": true,
    "title": "Пуховик Galliano"
+  },
+  "amahasla:7217:Пуховик Diesel": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T03:19:32.930058+00:00",
+   "post_id": 7217,
+   "posted": "2026-12-04T07:35:04+00:00",
+   "price": 14990,
+   "reported": false,
+   "title": "Пуховик Diesel"
   },
   "amahasla:7218:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
