@@ -7296,6 +7296,15 @@
    "price": 13500,
    "reported": true,
    "title": "Кеды Vivienne Westwood Camo"
+  },
+  "rusclothing:22065:Свитер Chanel Uniform": {
+   "channel": "rusclothing",
+   "detected": "2026-12-06T14:42:05.445952+00:00",
+   "post_id": 22065,
+   "posted": "2026-12-06T08:08:11+00:00",
+   "price": 18000,
+   "reported": false,
+   "title": "Свитер Chanel Uniform"
   }
  }
 }
