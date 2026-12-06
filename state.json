@@ -3922,6 +3922,15 @@
    "reported": true,
    "title": "Пуховик Tommy Jeans"
   },
+  "amahasla:7038:Кроссовки Adidas Raf Simons Detroit Runner": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T22:06:56.511609+00:00",
+   "post_id": 7038,
+   "posted": "2026-11-13T11:55:03+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Кроссовки Adidas Raf Simons Detroit Runner"
+  },
   "amahasla:7039:Бомбер Diesel Alaska": {
    "channel": "amahasla",
    "detected": null,
@@ -4300,6 +4309,15 @@
    "reported": true,
    "title": "Поло Dolce & Gabbana D&G"
   },
+  "amahasla:7131:Велоджерси Tinkoff Saxo Bank": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T22:06:56.511609+00:00",
+   "post_id": 7131,
+   "posted": "2026-11-24T08:03:53+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Велоджерси Tinkoff Saxo Bank"
+  },
   "amahasla:7146:Зип-Худи Dolce & Gabbana D&G": {
    "channel": "amahasla",
    "detected": null,
@@ -4444,6 +4462,15 @@
    "reported": true,
    "title": "Рюкзак Kenzo Paris Eye Buckle"
   },
+  "amahasla:7195:Худи Dolce & Gabbana Logo Brown": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T22:06:56.511609+00:00",
+   "post_id": 7195,
+   "posted": "2026-12-01T14:45:08+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "Худи Dolce & Gabbana Logo Brown"
+  },
   "amahasla:7197:Пуховик Emporio Armani": {
    "channel": "amahasla",
    "detected": "2026-12-01T21:35:32.148592+00:00",
@@ -4480,6 +4507,15 @@
    "reported": true,
    "title": "Пуховик Guess Shiny Glossy"
   },
+  "amahasla:7202:Пуховик Guess Logo": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T22:06:56.511609+00:00",
+   "post_id": 7202,
+   "posted": "2026-12-02T13:01:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Пуховик Guess Logo"
+  },
   "amahasla:7206:Пуховик Galliano": {
    "channel": "amahasla",
    "detected": "2026-12-04T22:13:28.054852+00:00",
@@ -4497,6 +4533,15 @@
    "price": 12990,
    "reported": true,
    "title": "Пуховик Guess Logo"
+  },
+  "amahasla:7213:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T22:06:56.511609+00:00",
+   "post_id": 7213,
+   "posted": "2026-12-03T14:31:15+00:00",
+   "price": 14490,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "amahasla:7217:Пуховик Diesel": {
    "channel": "amahasla",
@@ -4523,6 +4568,24 @@
    "posted": "2026-12-04T13:30:34+00:00",
    "price": 9990,
    "reported": true,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
+  "amahasla:7228:Converse x Rick Owens DRKSHDW TURBOWPN Mid": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T22:06:56.511609+00:00",
+   "post_id": 7228,
+   "posted": "2026-12-05T10:32:01+00:00",
+   "price": 16990,
+   "reported": false,
+   "title": "Converse x Rick Owens DRKSHDW TURBOWPN Mid"
+  },
+  "amahasla:7232:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-06T22:06:56.511609+00:00",
+   "post_id": 7232,
+   "posted": "2026-12-05T16:31:01+00:00",
+   "price": 10490,
+   "reported": false,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
