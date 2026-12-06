@@ -7270,6 +7270,15 @@
    "reported": true,
    "title": "Сумка Number Nine Eastpak"
   },
+  "rusclothing:22010:Giuseppe Zanotti Twin Buckle": {
+   "channel": "rusclothing",
+   "detected": "2026-12-06T10:25:05.419151+00:00",
+   "post_id": 22010,
+   "posted": "2026-12-04T18:09:15+00:00",
+   "price": 19500,
+   "reported": false,
+   "title": "Giuseppe Zanotti Twin Buckle"
+  },
   "rusclothing:22041:Кеды Vivienne Westwood Camo": {
    "channel": "rusclothing",
    "detected": "2026-12-05T13:37:38.019761+00:00",
