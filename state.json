@@ -13,7 +13,7 @@
   "passageekb"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-05",
+ "last_report_day": "2026-12-06",
  "offset": 238070938,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -3208,7 +3208,7 @@
    "post_id": 6887,
    "posted": "2026-10-24T13:59:01+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Vivienne Westwood Plimsoll Low-Top"
   },
   "amahasla:6890:Кроссовки Nike Air Force 1 Mid Off-White": {
@@ -4153,7 +4153,7 @@
    "post_id": 7098,
    "posted": "2026-11-20T13:20:08+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "amahasla:7099:Худи Гоша Рубчинский Флаги": {
@@ -4495,7 +4495,7 @@
    "post_id": 7207,
    "posted": "2026-12-02T18:40:08+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo"
   },
   "amahasla:7217:Пуховик Diesel": {
@@ -4504,7 +4504,7 @@
    "post_id": 7217,
    "posted": "2026-12-04T07:35:04+00:00",
    "price": 14990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Diesel"
   },
   "amahasla:7218:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -5044,7 +5044,7 @@
    "post_id": 3200,
    "posted": "2025-11-29T12:05:23+00:00",
    "price": 6500,
-   "reported": false,
+   "reported": true,
    "title": "Зип олимпийка Polo ralph lauren Norway"
   },
   "gekonstore:3202:Футболка Denim & Supply ralph lauren usa flag": {
@@ -7285,7 +7285,7 @@
    "post_id": 22010,
    "posted": "2026-12-04T18:09:15+00:00",
    "price": 19500,
-   "reported": false,
+   "reported": true,
    "title": "Giuseppe Zanotti Twin Buckle"
   },
   "rusclothing:22041:Кеды Vivienne Westwood Camo": {
