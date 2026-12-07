@@ -9926,6 +9926,15 @@
    "price": 18000,
    "reported": true,
    "title": "Adidas Rick Owens Mastodon"
+  },
+  "rusclothing:22170:Худи Jeremy Scott Pizza Hut": {
+   "channel": "rusclothing",
+   "detected": "2026-12-07T14:55:43.958978+00:00",
+   "post_id": 22170,
+   "posted": "2026-12-07T13:15:31+00:00",
+   "price": 5500,
+   "reported": false,
+   "title": "Худи Jeremy Scott Pizza Hut"
   }
  }
 }
