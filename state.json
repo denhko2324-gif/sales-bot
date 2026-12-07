@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-06",
+ "last_report_day": "2026-12-07",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2796,7 +2796,7 @@
    "post_id": 8312,
    "posted": "2026-12-05T12:43:17+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8313:#ПРОДАНО": {
@@ -2832,7 +2832,7 @@
    "post_id": 8321,
    "posted": "2026-12-06T15:46:44+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "amahasla:6307:Лонгслив Stone Island Marina": {
@@ -6459,7 +6459,7 @@
    "post_id": 7038,
    "posted": "2026-11-13T11:55:03+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Adidas Raf Simons Detroit Runner"
   },
   "amahasla:7039:Бомбер Diesel Alaska": {
@@ -6846,7 +6846,7 @@
    "post_id": 7131,
    "posted": "2026-11-24T08:03:53+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Велоджерси Tinkoff Saxo Bank"
   },
   "amahasla:7146:Зип-Худи Dolce & Gabbana D&G": {
@@ -6999,7 +6999,7 @@
    "post_id": 7195,
    "posted": "2026-12-01T14:45:08+00:00",
    "price": 8490,
-   "reported": false,
+   "reported": true,
    "title": "Худи Dolce & Gabbana Logo Brown"
   },
   "amahasla:7197:Пуховик Emporio Armani": {
@@ -7044,7 +7044,7 @@
    "post_id": 7202,
    "posted": "2026-12-02T13:01:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo"
   },
   "amahasla:7206:Пуховик Galliano": {
@@ -7071,7 +7071,7 @@
    "post_id": 7213,
    "posted": "2026-12-03T14:31:15+00:00",
    "price": 14490,
-   "reported": false,
+   "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "amahasla:7217:Пуховик Diesel": {
@@ -7107,7 +7107,7 @@
    "post_id": 7228,
    "posted": "2026-12-05T10:32:01+00:00",
    "price": 16990,
-   "reported": false,
+   "reported": true,
    "title": "Converse x Rick Owens DRKSHDW TURBOWPN Mid"
   },
   "amahasla:7232:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -7116,7 +7116,7 @@
    "post_id": 7232,
    "posted": "2026-12-05T16:31:01+00:00",
    "price": 10490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -8682,7 +8682,7 @@
    "post_id": 3565,
    "posted": "2026-05-17T12:03:39+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "Number (N)ine Tribal Heart Camo Long Sleeve 2004"
   },
   "gekonstore:3567:Зип олимпийка Polo ralph lauren Italy 2010": {
@@ -9393,7 +9393,7 @@
    "post_id": 3877,
    "posted": "2026-11-13T09:01:12+00:00",
    "price": 13000,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Polo ralph lauren"
   },
   "gekonstore:3880:Пуховик Polo ralph lauren USA": {
@@ -9915,8 +9915,17 @@
    "post_id": 22065,
    "posted": "2026-12-06T08:08:11+00:00",
    "price": 18000,
-   "reported": false,
+   "reported": true,
    "title": "Свитер Chanel Uniform"
+  },
+  "rusclothing:22136:Adidas Rick Owens Mastodon": {
+   "channel": "rusclothing",
+   "detected": "2026-12-07T13:57:32.703032+00:00",
+   "post_id": 22136,
+   "posted": "2026-12-07T07:09:01+00:00",
+   "price": 18000,
+   "reported": true,
+   "title": "Adidas Rick Owens Mastodon"
   }
  }
 }
