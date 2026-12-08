@@ -6714,6 +6714,15 @@
    "reported": true,
    "title": "Пуховик Guess"
   },
+  "amahasla:7094:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T20:43:04.061939+00:00",
+   "post_id": 7094,
+   "posted": "2026-11-20T07:20:02+00:00",
+   "price": 15990,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
+  },
   "amahasla:7096:Пуховик Calvin Klein cK": {
    "channel": "amahasla",
    "detected": null,
@@ -6785,6 +6794,15 @@
    "price": 13490,
    "reported": true,
    "title": "Свитшот Stone Island"
+  },
+  "amahasla:7106:Пуховик Armani Exchange Icon Period": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T20:43:04.061939+00:00",
+   "post_id": 7106,
+   "posted": "2026-11-21T14:10:08+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Пуховик Armani Exchange Icon Period"
   },
   "amahasla:7107:Худи Marcelo Burlon": {
    "channel": "amahasla",
@@ -6893,6 +6911,15 @@
    "price": 9990,
    "reported": true,
    "title": "Велоджерси Tinkoff Saxo Bank"
+  },
+  "amahasla:7135:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T20:43:04.061939+00:00",
+   "post_id": 7135,
+   "posted": "2026-11-24T12:39:01+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Свитшот Stone Island"
   },
   "amahasla:7146:Зип-Худи Dolce & Gabbana D&G": {
    "channel": "amahasla",
@@ -7110,6 +7137,15 @@
    "reported": true,
    "title": "Пуховик Guess Logo"
   },
+  "amahasla:7203:Пуховик Diesel": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T20:43:04.061939+00:00",
+   "post_id": 7203,
+   "posted": "2026-12-02T13:56:27+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Пуховик Diesel"
+  },
   "amahasla:7206:Пуховик Galliano": {
    "channel": "amahasla",
    "detected": "2026-12-04T22:13:28.054852+00:00",
@@ -7155,6 +7191,15 @@
    "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
+  "amahasla:7221:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T20:43:04.061939+00:00",
+   "post_id": 7221,
+   "posted": "2026-12-04T11:50:02+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
   "amahasla:7222:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
    "detected": "2026-12-04T22:13:28.054852+00:00",
@@ -7172,6 +7217,15 @@
    "price": 16990,
    "reported": true,
    "title": "Converse x Rick Owens DRKSHDW TURBOWPN Mid"
+  },
+  "amahasla:7231:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T20:43:04.061939+00:00",
+   "post_id": 7231,
+   "posted": "2026-12-05T15:08:01+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "amahasla:7232:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
