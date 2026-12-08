@@ -2871,6 +2871,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8336:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-08T21:37:26.267819+00:00",
+   "post_id": 8336,
+   "posted": "2026-12-08T15:34:23+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "amahasla:6307:Лонгслив Stone Island Marina": {
    "channel": "amahasla",
    "detected": null,
