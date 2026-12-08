@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-07",
+ "last_report_day": "2026-12-08",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2256,7 +2256,7 @@
    "post_id": 7998,
    "posted": "2026-11-14T09:00:46+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8008:#ПРОДАНО": {
@@ -2427,7 +2427,7 @@
    "post_id": 8062,
    "posted": "2026-11-17T07:25:37+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8069:#ПРОДАНО": {
@@ -2850,7 +2850,7 @@
    "post_id": 8318,
    "posted": "2026-12-06T12:17:35+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8321:#ПРОДАНО": {
@@ -2868,7 +2868,7 @@
    "post_id": 8330,
    "posted": "2026-12-08T09:55:06+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "amahasla:6307:Лонгслив Stone Island Marina": {
@@ -4362,7 +4362,7 @@
    "post_id": 6597,
    "posted": "2026-09-20T10:49:40+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island Pocket"
   },
   "amahasla:6598:Пуховик Marcelo Burlon Trapial Snake": {
@@ -6936,7 +6936,7 @@
    "post_id": 7156,
    "posted": "2026-11-26T11:16:01+00:00",
    "price": 7290,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Diesel Zipped"
   },
   "amahasla:7157:Свитшот Stone Island": {
@@ -7044,7 +7044,7 @@
    "post_id": 7191,
    "posted": "2026-11-30T18:40:06+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Calvin Klein cK"
   },
   "amahasla:7192:Рюкзак Kenzo Paris Eye Buckle": {
@@ -7188,7 +7188,7 @@
    "post_id": 7239,
    "posted": "2026-12-06T16:31:19+00:00",
    "price": 10490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -9303,7 +9303,7 @@
    "post_id": 3745,
    "posted": "2026-09-25T17:03:23+00:00",
    "price": 32000,
-   "reported": false,
+   "reported": true,
    "title": "Nike X Comme Des Garcons CDG"
   },
   "gekonstore:3746:Maison margiela replica": {
@@ -9996,7 +9996,7 @@
    "post_id": 22057,
    "posted": "2026-12-05T18:56:28+00:00",
    "price": 17000,
-   "reported": false,
+   "reported": true,
    "title": "Giuseppe Zanotti Pink Spike"
   },
   "rusclothing:22065:Свитер Chanel Uniform": {
@@ -10014,7 +10014,7 @@
    "post_id": 22070,
    "posted": "2026-12-06T09:41:59+00:00",
    "price": 7000,
-   "reported": false,
+   "reported": true,
    "title": "Зип Худи Ami Gap"
   },
   "rusclothing:22136:Adidas Rick Owens Mastodon": {
@@ -10032,7 +10032,7 @@
    "post_id": 22170,
    "posted": "2026-12-07T13:15:31+00:00",
    "price": 5500,
-   "reported": false,
+   "reported": true,
    "title": "Худи Jeremy Scott Pizza Hut"
   }
  }
