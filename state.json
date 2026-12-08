@@ -10017,6 +10017,15 @@
    "reported": true,
    "title": "Зип Худи Ami Gap"
   },
+  "rusclothing:22130:Парфюм Yohji Yamamoto": {
+   "channel": "rusclothing",
+   "detected": "2026-12-08T15:52:09.566250+00:00",
+   "post_id": 22130,
+   "posted": "2026-12-06T21:03:01+00:00",
+   "price": 6000,
+   "reported": false,
+   "title": "Парфюм Yohji Yamamoto"
+  },
   "rusclothing:22136:Adidas Rick Owens Mastodon": {
    "channel": "rusclothing",
    "detected": "2026-12-07T13:57:32.703032+00:00",
