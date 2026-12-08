@@ -4329,6 +4329,15 @@
    "reported": true,
    "title": "Поло Raf Simons x Fred Perry"
   },
+  "amahasla:6597:Свитшот Stone Island Pocket": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T08:10:14.733153+00:00",
+   "post_id": 6597,
+   "posted": "2026-09-20T10:49:40+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Свитшот Stone Island Pocket"
+  },
   "amahasla:6598:Пуховик Marcelo Burlon Trapial Snake": {
    "channel": "amahasla",
    "detected": null,
@@ -6894,6 +6903,15 @@
    "reported": true,
    "title": "Худи Dolce & Gabbana"
   },
+  "amahasla:7156:Свитшот Diesel Zipped": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T08:10:14.733153+00:00",
+   "post_id": 7156,
+   "posted": "2026-11-26T11:16:01+00:00",
+   "price": 7290,
+   "reported": false,
+   "title": "Свитшот Diesel Zipped"
+  },
   "amahasla:7157:Свитшот Stone Island": {
    "channel": "amahasla",
    "detected": "2026-11-29T00:07:38.927562+00:00",
@@ -6992,6 +7010,15 @@
    "price": 14990,
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
+  },
+  "amahasla:7191:Пуховик Calvin Klein cK": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T08:10:14.733153+00:00",
+   "post_id": 7191,
+   "posted": "2026-11-30T18:40:06+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Пуховик Calvin Klein cK"
   },
   "amahasla:7192:Рюкзак Kenzo Paris Eye Buckle": {
    "channel": "amahasla",
@@ -7126,6 +7153,15 @@
    "posted": "2026-12-05T16:31:01+00:00",
    "price": 10490,
    "reported": true,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
+  "amahasla:7239:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-08T08:10:14.733153+00:00",
+   "post_id": 7239,
+   "posted": "2026-12-06T16:31:19+00:00",
+   "price": 10490,
+   "reported": false,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
