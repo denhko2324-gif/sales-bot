@@ -10052,6 +10052,15 @@
    "price": 5500,
    "reported": true,
    "title": "Худи Jeremy Scott Pizza Hut"
+  },
+  "rusclothing:22217:Isabel Marant Converse High": {
+   "channel": "rusclothing",
+   "detected": "2026-12-08T18:40:37.318034+00:00",
+   "post_id": 22217,
+   "posted": "2026-12-08T12:07:23+00:00",
+   "price": 10000,
+   "reported": false,
+   "title": "Isabel Marant Converse High"
   }
  }
 }
