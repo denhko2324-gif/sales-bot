@@ -2565,6 +2565,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8164:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-09T17:59:22.004322+00:00",
+   "post_id": 8164,
+   "posted": "2026-11-26T09:26:04+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8165:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": null,
@@ -2581,6 +2590,15 @@
    "posted": "2026-11-26T09:49:34+00:00",
    "price": null,
    "reported": true,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8169:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-09T17:59:22.004322+00:00",
+   "post_id": 8169,
+   "posted": "2026-11-26T11:46:27+00:00",
+   "price": null,
+   "reported": false,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8170:#ПРОДАНО": {
@@ -5219,6 +5237,15 @@
    "price": 14990,
    "reported": true,
    "title": "Бомбер Diesel Alaska"
+  },
+  "amahasla:6762:Пуховик Guess Glossy Monogram": {
+   "channel": "amahasla",
+   "detected": "2026-12-09T17:59:22.004322+00:00",
+   "post_id": 6762,
+   "posted": "2026-10-10T11:53:55+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Пуховик Guess Glossy Monogram"
   },
   "amahasla:6766:Кроссовки Nike NOCTA x Hot Step Air Terra “Light Bone”": {
    "channel": "amahasla",
