@@ -10178,6 +10178,15 @@
    "price": 10000,
    "reported": true,
    "title": "Isabel Marant Converse High"
+  },
+  "rusclothing:22297:Подвеска Juicy Couture ✡️": {
+   "channel": "rusclothing",
+   "detected": "2026-12-09T18:55:16.148413+00:00",
+   "post_id": 22297,
+   "posted": "2026-12-09T18:37:19+00:00",
+   "price": 4000,
+   "reported": false,
+   "title": "Подвеска Juicy Couture ✡️"
   }
  }
 }
