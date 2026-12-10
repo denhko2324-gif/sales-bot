@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-09",
+ "last_report_day": "2026-12-10",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -1554,7 +1554,7 @@
    "post_id": 7554,
    "posted": "2026-09-29T15:20:27+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:7557:#ПРОДАНО": {
@@ -2472,7 +2472,7 @@
    "post_id": 8085,
    "posted": "2026-11-19T16:26:22+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8090:#ПРОДАНО": {
@@ -2571,7 +2571,7 @@
    "post_id": 8164,
    "posted": "2026-11-26T09:26:04+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8165:#ПРОДАНО": {
@@ -2598,7 +2598,7 @@
    "post_id": 8169,
    "posted": "2026-11-26T11:46:27+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8170:#ПРОДАНО": {
@@ -2661,7 +2661,7 @@
    "post_id": 8190,
    "posted": "2026-11-27T09:53:01+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8191:#ПРОДАНО": {
@@ -5244,7 +5244,7 @@
    "post_id": 6762,
    "posted": "2026-10-10T11:53:55+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Glossy Monogram"
   },
   "amahasla:6766:Кроссовки Nike NOCTA x Hot Step Air Terra “Light Bone”": {
@@ -10095,7 +10095,7 @@
    "post_id": 21979,
    "posted": "2026-12-04T13:43:03+00:00",
    "price": 10000,
-   "reported": false,
+   "reported": true,
    "title": "Часы D&G"
   },
   "rusclothing:22005:Сумка Number Nine Eastpak": {
@@ -10194,7 +10194,7 @@
    "post_id": 22297,
    "posted": "2026-12-09T18:37:19+00:00",
    "price": 4000,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска Juicy Couture ✡️"
   },
   "rusclothing:22307:Подвеска Juicy Couture ✡️ Состояние отличное Длина цепи - 38 см Коробка в комплекте Цена: (на руках) Связь: @givemegosharubchinskiyпо репостам вижу что очень понравилось, ща добавлю кое че, 10 минут": {
@@ -10203,7 +10203,7 @@
    "post_id": 22307,
    "posted": "2026-12-09T19:26:22+00:00",
    "price": 4000,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска Juicy Couture ✡️ Состояние отличное Длина цепи - 38 см Коробка в комплекте Цена: (на руках) Связь: @givemegosharubchinskiyпо репостам вижу что очень понравилось, ща добавлю кое че, 10 минут"
   },
   "rusclothing:22309:Подвеска Gucci": {
@@ -10212,7 +10212,7 @@
    "post_id": 22309,
    "posted": "2026-12-09T19:44:38+00:00",
    "price": 50000,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска Gucci"
   },
   "rusclothing:22314:Подвеска Gucci «Звезда Давида» 2000’s Состояние отличное Серебро 925 Длина цепи - 59 см Полный комплект Цена: (на руках) Связь: @givemegosharubchinskiyевреям скидка 50%": {
@@ -10221,7 +10221,7 @@
    "post_id": 22314,
    "posted": "2026-12-09T19:54:43+00:00",
    "price": 50000,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска Gucci «Звезда Давида» 2000’s Состояние отличное Серебро 925 Длина цепи - 59 см Полный комплект Цена: (на руках) Связь: @givemegosharubchinskiyевреям скидка 50%"
   }
  }
