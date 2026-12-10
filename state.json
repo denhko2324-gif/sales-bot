@@ -10089,6 +10089,15 @@
    "reported": true,
    "title": "Шуба Moschino H&M Jeremy Scott"
   },
+  "rusclothing:21979:Часы D&G": {
+   "channel": "rusclothing",
+   "detected": "2026-12-10T07:57:32.885214+00:00",
+   "post_id": 21979,
+   "posted": "2026-12-04T13:43:03+00:00",
+   "price": 10000,
+   "reported": false,
+   "title": "Часы D&G"
+  },
   "rusclothing:22005:Сумка Number Nine Eastpak": {
    "channel": "rusclothing",
    "detected": "2026-12-04T18:23:54.579366+00:00",
