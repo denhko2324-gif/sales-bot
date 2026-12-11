@@ -2943,6 +2943,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8371:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-11T18:11:09.124438+00:00",
+   "post_id": 8371,
+   "posted": "2026-12-11T15:53:26+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "amahasla:6307:Лонгслив Stone Island Marina": {
    "channel": "amahasla",
    "detected": null,
@@ -10412,6 +10421,15 @@
    "price": 8000,
    "reported": true,
    "title": "Часы Jean Paul Gaultier 1990"
+  },
+  "rusclothing:22341:Олимпийка Y-3 2008": {
+   "channel": "rusclothing",
+   "detected": "2026-12-11T18:11:09.124438+00:00",
+   "post_id": 22341,
+   "posted": "2026-12-10T17:15:01+00:00",
+   "price": 7500,
+   "reported": false,
+   "title": "Олимпийка Y-3 2008"
   }
  }
 }
