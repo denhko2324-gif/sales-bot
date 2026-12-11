@@ -10430,6 +10430,15 @@
    "price": 7500,
    "reported": false,
    "title": "Олимпийка Y-3 2008"
+  },
+  "rusclothing:22394:Подвеска Givenchy Parfums": {
+   "channel": "rusclothing",
+   "detected": "2026-12-11T19:42:43.058451+00:00",
+   "post_id": 22394,
+   "posted": "2026-12-11T18:02:02+00:00",
+   "price": 3700,
+   "reported": false,
+   "title": "Подвеска Givenchy Parfums"
   }
  }
 }
