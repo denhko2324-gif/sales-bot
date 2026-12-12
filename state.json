@@ -7155,6 +7155,15 @@
    "reported": true,
    "title": "Свитшот Stone Island"
   },
+  "amahasla:7163:Худи Dolce & Gabbana DGFAMILY": {
+   "channel": "amahasla",
+   "detected": "2026-12-11T23:54:35.827482+00:00",
+   "post_id": 7163,
+   "posted": "2026-11-27T09:21:01+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Худи Dolce & Gabbana DGFAMILY"
+  },
   "amahasla:7165:Свитшот Stone Island": {
    "channel": "amahasla",
    "detected": "2026-11-29T00:07:38.927562+00:00",
@@ -7199,6 +7208,15 @@
    "price": 13490,
    "reported": true,
    "title": "Пуховик Polo Ralph Lauren Camo"
+  },
+  "amahasla:7176:Пуховик GU x Undercover": {
+   "channel": "amahasla",
+   "detected": "2026-12-11T23:54:35.827482+00:00",
+   "post_id": 7176,
+   "posted": "2026-11-29T08:33:01+00:00",
+   "price": 17990,
+   "reported": false,
+   "title": "Пуховик GU x Undercover"
   },
   "amahasla:7177:Пуховик Diesel W-Rolf-NW Polygiene ViralOff®": {
    "channel": "amahasla",
@@ -7362,6 +7380,15 @@
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
+  "amahasla:7214:Худи Dolce & Gabbana Marlyn Monroe": {
+   "channel": "amahasla",
+   "detected": "2026-12-11T23:54:35.827482+00:00",
+   "post_id": 7214,
+   "posted": "2026-12-03T16:03:09+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Худи Dolce & Gabbana Marlyn Monroe"
+  },
   "amahasla:7217:Пуховик Diesel": {
    "channel": "amahasla",
    "detected": "2026-12-06T03:19:32.930058+00:00",
@@ -7451,6 +7478,15 @@
    "price": 10490,
    "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
+  "amahasla:7242:Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»": {
+   "channel": "amahasla",
+   "detected": "2026-12-11T23:54:35.827482+00:00",
+   "post_id": 7242,
+   "posted": "2026-12-07T11:25:06+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
   },
   "amahasla:7256:Кроссовки Jimmy Choo Belgravia High": {
    "channel": "amahasla",
