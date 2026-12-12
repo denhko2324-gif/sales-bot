@@ -2520,6 +2520,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8131:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-12T08:58:36.431852+00:00",
+   "post_id": 8131,
+   "posted": "2026-11-22T14:17:54+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8156:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": null,
@@ -2860,6 +2869,15 @@
    "posted": "2026-12-04T14:12:47+00:00",
    "price": null,
    "reported": true,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8305:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-12T08:58:36.431852+00:00",
+   "post_id": 8305,
+   "posted": "2026-12-04T15:02:41+00:00",
+   "price": null,
+   "reported": false,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8306:#ПРОДАНО": {
