@@ -7227,6 +7227,15 @@
    "reported": true,
    "title": "Пуховик Raw G-Star"
   },
+  "amahasla:7170:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-12T18:41:10.007639+00:00",
+   "post_id": 7170,
+   "posted": "2026-11-28T07:26:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Свитшот Stone Island"
+  },
   "amahasla:7172:Пуховик Emporio Armani Glossy": {
    "channel": "amahasla",
    "detected": "2026-12-10T18:05:13.119946+00:00",
@@ -7559,6 +7568,15 @@
    "price": 14990,
    "reported": true,
    "title": "Кроссовки Alejandro Ingelmo Camo Calf Hair High-Top"
+  },
+  "amahasla:7284:Кроссовки Valentino Garavani Open Skate": {
+   "channel": "amahasla",
+   "detected": "2026-12-12T18:41:10.007639+00:00",
+   "post_id": 7284,
+   "posted": "2026-12-12T14:54:01+00:00",
+   "price": 17990,
+   "reported": false,
+   "title": "Кроссовки Valentino Garavani Open Skate"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
@@ -10511,6 +10529,24 @@
    "price": 3700,
    "reported": true,
    "title": "Подвеска Givenchy Parfums"
+  },
+  "rusclothing:22480:Кольцо D&G": {
+   "channel": "rusclothing",
+   "detected": "2026-12-12T18:41:10.007639+00:00",
+   "post_id": 22480,
+   "posted": "2026-12-12T17:17:22+00:00",
+   "price": 5000,
+   "reported": false,
+   "title": "Кольцо D&G"
+  },
+  "rusclothing:22491:Hot Wheels Arizona": {
+   "channel": "rusclothing",
+   "detected": "2026-12-12T18:41:10.007639+00:00",
+   "post_id": 22491,
+   "posted": "2026-12-12T18:09:25+00:00",
+   "price": 3000,
+   "reported": false,
+   "title": "Hot Wheels Arizona"
   }
  }
 }
