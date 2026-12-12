@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-11",
+ "last_report_day": "2026-12-12",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2526,7 +2526,7 @@
    "post_id": 8131,
    "posted": "2026-11-22T14:17:54+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8156:#ПРОДАНО": {
@@ -2544,7 +2544,7 @@
    "post_id": 8158,
    "posted": "2026-11-25T17:18:47+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8159:#ПРОДАНО": {
@@ -2760,7 +2760,7 @@
    "post_id": 8231,
    "posted": "2026-11-29T10:28:51+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8232:#ПРОДАНО": {
@@ -2886,7 +2886,7 @@
    "post_id": 8305,
    "posted": "2026-12-04T15:02:41+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8306:#ПРОДАНО": {
@@ -2958,7 +2958,7 @@
    "post_id": 8328,
    "posted": "2026-12-07T15:03:11+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8330:#ПРОДАНО": {
@@ -2985,7 +2985,7 @@
    "post_id": 8371,
    "posted": "2026-12-11T15:53:26+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "amahasla:6307:Лонгслив Stone Island Marina": {
@@ -7197,7 +7197,7 @@
    "post_id": 7163,
    "posted": "2026-11-27T09:21:01+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Худи Dolce & Gabbana DGFAMILY"
   },
   "amahasla:7165:Свитшот Stone Island": {
@@ -7251,7 +7251,7 @@
    "post_id": 7176,
    "posted": "2026-11-29T08:33:01+00:00",
    "price": 17990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик GU x Undercover"
   },
   "amahasla:7177:Пуховик Diesel W-Rolf-NW Polygiene ViralOff®": {
@@ -7422,7 +7422,7 @@
    "post_id": 7214,
    "posted": "2026-12-03T16:03:09+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Худи Dolce & Gabbana Marlyn Monroe"
   },
   "amahasla:7217:Пуховик Diesel": {
@@ -7521,7 +7521,7 @@
    "post_id": 7242,
    "posted": "2026-12-07T11:25:06+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
   },
   "amahasla:7256:Кроссовки Jimmy Choo Belgravia High": {
@@ -10500,7 +10500,7 @@
    "post_id": 22341,
    "posted": "2026-12-10T17:15:01+00:00",
    "price": 7500,
-   "reported": false,
+   "reported": true,
    "title": "Олимпийка Y-3 2008"
   },
   "rusclothing:22394:Подвеска Givenchy Parfums": {
@@ -10509,7 +10509,7 @@
    "post_id": 22394,
    "posted": "2026-12-11T18:02:02+00:00",
    "price": 3700,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска Givenchy Parfums"
   }
  }
