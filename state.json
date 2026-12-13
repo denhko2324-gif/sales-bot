@@ -7488,6 +7488,15 @@
    "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
+  "amahasla:7225:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-13T22:45:46.722910+00:00",
+   "post_id": 7225,
+   "posted": "2026-12-04T18:15:09+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Свитшот Stone Island"
+  },
   "amahasla:7226:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
    "detected": "2026-12-10T18:05:13.119946+00:00",
@@ -7505,6 +7514,15 @@
    "price": 16990,
    "reported": true,
    "title": "Converse x Rick Owens DRKSHDW TURBOWPN Mid"
+  },
+  "amahasla:7230:Кеды Valentino Garavani Open VLTN Star Low-Top": {
+   "channel": "amahasla",
+   "detected": "2026-12-13T22:45:46.722910+00:00",
+   "post_id": 7230,
+   "posted": "2026-12-05T13:28:01+00:00",
+   "price": 14990,
+   "reported": false,
+   "title": "Кеды Valentino Garavani Open VLTN Star Low-Top"
   },
   "amahasla:7231:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
@@ -7560,6 +7578,15 @@
    "reported": true,
    "title": "Кроссовки Jimmy Choo Belgravia High"
   },
+  "amahasla:7259:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-13T22:45:46.722910+00:00",
+   "post_id": 7259,
+   "posted": "2026-12-09T10:31:01+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
   "amahasla:7261:Кроссовки Nike x Undercover Air Force 1 Low SP": {
    "channel": "amahasla",
    "detected": "2026-12-11T07:04:30.676271+00:00",
@@ -7587,6 +7614,33 @@
    "reported": true,
    "title": "Кроссовки Alejandro Ingelmo Camo Calf Hair High-Top"
   },
+  "amahasla:7269:Пуховик Guess Shiny Glossy": {
+   "channel": "amahasla",
+   "detected": "2026-12-13T22:45:46.722910+00:00",
+   "post_id": 7269,
+   "posted": "2026-12-10T15:58:01+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Пуховик Guess Shiny Glossy"
+  },
+  "amahasla:7270:Пуховик Guess Logo": {
+   "channel": "amahasla",
+   "detected": "2026-12-13T22:45:46.722910+00:00",
+   "post_id": 7270,
+   "posted": "2026-12-10T17:51:01+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Пуховик Guess Logo"
+  },
+  "amahasla:7272:Пуховик Armani Exchange Icon Period": {
+   "channel": "amahasla",
+   "detected": "2026-12-13T22:45:46.722910+00:00",
+   "post_id": 7272,
+   "posted": "2026-12-11T09:19:01+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Пуховик Armani Exchange Icon Period"
+  },
   "amahasla:7284:Кроссовки Valentino Garavani Open Skate": {
    "channel": "amahasla",
    "detected": "2026-12-12T18:41:10.007639+00:00",
@@ -7595,6 +7649,15 @@
    "price": 17990,
    "reported": true,
    "title": "Кроссовки Valentino Garavani Open Skate"
+  },
+  "amahasla:7286:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-13T22:45:46.722910+00:00",
+   "post_id": 7286,
+   "posted": "2026-12-12T18:05:00+00:00",
+   "price": 15990,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
