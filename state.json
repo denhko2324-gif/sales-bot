@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-12",
+ "last_report_day": "2026-12-13",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2886,7 +2886,7 @@
    "post_id": 8304,
    "posted": "2026-12-04T15:02:38+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8305:#ПРОДАНО": {
@@ -7242,7 +7242,7 @@
    "post_id": 7170,
    "posted": "2026-11-28T07:26:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:7172:Пуховик Emporio Armani Glossy": {
@@ -7584,7 +7584,7 @@
    "post_id": 7284,
    "posted": "2026-12-12T14:54:01+00:00",
    "price": 17990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Valentino Garavani Open Skate"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -10455,7 +10455,7 @@
    "post_id": 22152,
    "posted": "2026-12-07T09:45:29+00:00",
    "price": 15000,
-   "reported": false,
+   "reported": true,
    "title": "Браслет Dior"
   },
   "rusclothing:22170:Худи Jeremy Scott Pizza Hut": {
@@ -10554,7 +10554,7 @@
    "post_id": 22480,
    "posted": "2026-12-12T17:17:22+00:00",
    "price": 5000,
-   "reported": false,
+   "reported": true,
    "title": "Кольцо D&G"
   },
   "rusclothing:22491:Hot Wheels Arizona": {
@@ -10563,7 +10563,7 @@
    "post_id": 22491,
    "posted": "2026-12-12T18:09:25+00:00",
    "price": 3000,
-   "reported": false,
+   "reported": true,
    "title": "Hot Wheels Arizona"
   }
  }
