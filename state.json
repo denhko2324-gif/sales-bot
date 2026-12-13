@@ -2880,6 +2880,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8304:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-13T10:51:58.508529+00:00",
+   "post_id": 8304,
+   "posted": "2026-12-04T15:02:38+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8305:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": "2026-12-12T08:58:36.431852+00:00",
@@ -10439,6 +10448,15 @@
    "price": 18000,
    "reported": true,
    "title": "Adidas Rick Owens Mastodon"
+  },
+  "rusclothing:22152:Браслет Dior": {
+   "channel": "rusclothing",
+   "detected": "2026-12-13T10:51:58.508529+00:00",
+   "post_id": 22152,
+   "posted": "2026-12-07T09:45:29+00:00",
+   "price": 15000,
+   "reported": false,
+   "title": "Браслет Dior"
   },
   "rusclothing:22170:Худи Jeremy Scott Pizza Hut": {
    "channel": "rusclothing",
