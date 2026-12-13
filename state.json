@@ -9900,6 +9900,15 @@
    "reported": true,
    "title": "Пуховик Polo ralph lauren"
   },
+  "gekonstore:3895:Maison margiela replica OG": {
+   "channel": "gekonstore",
+   "detected": "2026-12-13T19:55:32.110945+00:00",
+   "post_id": 3895,
+   "posted": "2026-11-26T18:34:35+00:00",
+   "price": 26000,
+   "reported": false,
+   "title": "Maison margiela replica OG"
+  },
   "gekonstore:3905:Maison margiela replica burgundy": {
    "channel": "gekonstore",
    "detected": "2026-11-29T10:22:49.205901+00:00",
@@ -9917,6 +9926,33 @@
    "price": 42000,
    "reported": true,
    "title": "Кожаная куртка C.P. Company"
+  },
+  "gekonstore:3918:Maison margiela replica": {
+   "channel": "gekonstore",
+   "detected": "2026-12-13T19:55:32.110945+00:00",
+   "post_id": 3918,
+   "posted": "2026-12-02T11:32:38+00:00",
+   "price": 22000,
+   "reported": false,
+   "title": "Maison margiela replica"
+  },
+  "gekonstore:3920:Maison margiela retro fit": {
+   "channel": "gekonstore",
+   "detected": "2026-12-13T19:55:32.110945+00:00",
+   "post_id": 3920,
+   "posted": "2026-12-02T18:00:54+00:00",
+   "price": 19000,
+   "reported": false,
+   "title": "Maison margiela retro fit"
+  },
+  "gekonstore:3925:Куртка Dolce & Gabbana": {
+   "channel": "gekonstore",
+   "detected": "2026-12-13T19:55:32.110945+00:00",
+   "post_id": 3925,
+   "posted": "2026-12-05T20:15:01+00:00",
+   "price": 43000,
+   "reported": false,
+   "title": "Куртка Dolce & Gabbana"
   },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
    "channel": "passageekb",
