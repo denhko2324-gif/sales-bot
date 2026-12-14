@@ -10431,6 +10431,15 @@
    "reported": true,
    "title": "Undercover Perfect Day FW16"
   },
+  "rusclothing:21665:Adidas Yohji Yamamoto Y-3": {
+   "channel": "rusclothing",
+   "detected": "2026-12-14T16:16:50.320914+00:00",
+   "post_id": 21665,
+   "posted": "2026-11-27T12:39:16+00:00",
+   "price": 11000,
+   "reported": false,
+   "title": "Adidas Yohji Yamamoto Y-3"
+  },
   "rusclothing:21703:Хайтопы Giuseppe Zanotti": {
    "channel": "rusclothing",
    "detected": "2026-11-28T21:58:54.919186+00:00",
