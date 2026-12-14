@@ -4554,6 +4554,15 @@
    "reported": true,
    "title": "Пуховик Diesel Alaska"
   },
+  "amahasla:6601:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-14T19:09:07.362163+00:00",
+   "post_id": 6601,
+   "posted": "2026-09-21T10:01:51+00:00",
+   "price": 13490,
+   "reported": false,
+   "title": "Свитшот Stone Island"
+  },
   "amahasla:6603:Часы Dolce & Gabbana D&G Crystal": {
    "channel": "amahasla",
    "detected": null,
@@ -6309,6 +6318,15 @@
    "reported": true,
    "title": "Шапка Moncler"
   },
+  "amahasla:6953:Рубашка Dolce & Gabbana D&G RUSSIA": {
+   "channel": "amahasla",
+   "detected": "2026-12-14T19:09:07.362163+00:00",
+   "post_id": 6953,
+   "posted": "2026-11-02T14:35:07+00:00",
+   "price": 7490,
+   "reported": false,
+   "title": "Рубашка Dolce & Gabbana D&G RUSSIA"
+  },
   "amahasla:6958:Пуховик Calvin Klein cK": {
    "channel": "amahasla",
    "detected": null,
@@ -7236,6 +7254,15 @@
    "reported": true,
    "title": "Свитшот Stone Island"
   },
+  "amahasla:7166:Dolce & Gabbana Runway «Hybrid» Sleeve Knit Jacket AW08": {
+   "channel": "amahasla",
+   "detected": "2026-12-14T19:09:07.362163+00:00",
+   "post_id": 7166,
+   "posted": "2026-11-27T15:35:41+00:00",
+   "price": 49990,
+   "reported": false,
+   "title": "Dolce & Gabbana Runway «Hybrid» Sleeve Knit Jacket AW08"
+  },
   "amahasla:7168:Пуховик Calvin Klein cK Glossy": {
    "channel": "amahasla",
    "detected": "2026-11-29T00:07:38.927562+00:00",
@@ -7560,6 +7587,15 @@
    "reported": true,
    "title": "Converse x Rick Owens DRKSHDW TURBOWPN Mid"
   },
+  "amahasla:7236:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-14T19:09:07.362163+00:00",
+   "post_id": 7236,
+   "posted": "2026-12-06T12:01:59+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
   "amahasla:7239:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
    "detected": "2026-12-08T08:10:14.733153+00:00",
@@ -7667,6 +7703,15 @@
    "price": 15990,
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
+  },
+  "amahasla:7294:Пуховик Emporio Armani": {
+   "channel": "amahasla",
+   "detected": "2026-12-14T19:09:07.362163+00:00",
+   "post_id": 7294,
+   "posted": "2026-12-13T16:27:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Пуховик Emporio Armani"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
