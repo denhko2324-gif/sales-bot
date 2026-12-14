@@ -10673,6 +10673,15 @@
    "price": 3000,
    "reported": true,
    "title": "Hot Wheels Arizona"
+  },
+  "rusclothing:22515:Браслет D&G": {
+   "channel": "rusclothing",
+   "detected": "2026-12-14T04:29:53.888610+00:00",
+   "post_id": 22515,
+   "posted": "2026-12-13T10:02:59+00:00",
+   "price": 6000,
+   "reported": false,
+   "title": "Браслет D&G"
   }
  }
 }
