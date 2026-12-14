@@ -10656,6 +10656,15 @@
    "reported": true,
    "title": "Подвеска Givenchy Parfums"
   },
+  "rusclothing:22433:Браслет Isabel Marant H&M": {
+   "channel": "rusclothing",
+   "detected": "2026-12-14T06:33:30.405149+00:00",
+   "post_id": 22433,
+   "posted": "2026-12-12T13:49:02+00:00",
+   "price": 4500,
+   "reported": false,
+   "title": "Браслет Isabel Marant H&M"
+  },
   "rusclothing:22480:Кольцо D&G": {
    "channel": "rusclothing",
    "detected": "2026-12-12T18:41:10.007639+00:00",
