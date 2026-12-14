@@ -6417,6 +6417,15 @@
    "reported": true,
    "title": "Пуховик Dolce & Gabbana D&G Alaska"
   },
+  "amahasla:6972:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-14T20:28:50.587814+00:00",
+   "post_id": 6972,
+   "posted": "2026-11-05T11:06:01+00:00",
+   "price": 13490,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
+  },
   "amahasla:6973:Пуховик Diesel": {
    "channel": "amahasla",
    "detected": null,
@@ -7703,6 +7712,15 @@
    "price": 15990,
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
+  },
+  "amahasla:7293:Пуховик Diesel": {
+   "channel": "amahasla",
+   "detected": "2026-12-14T20:28:50.587814+00:00",
+   "post_id": 7293,
+   "posted": "2026-12-13T15:16:01+00:00",
+   "price": 10790,
+   "reported": false,
+   "title": "Пуховик Diesel"
   },
   "amahasla:7294:Пуховик Emporio Armani": {
    "channel": "amahasla",
@@ -10763,6 +10781,15 @@
    "price": 6000,
    "reported": true,
    "title": "Браслет D&G"
+  },
+  "rusclothing:22533:Медведь Diesel Starbucks": {
+   "channel": "rusclothing",
+   "detected": "2026-12-14T20:28:50.587814+00:00",
+   "post_id": 22533,
+   "posted": "2026-12-13T15:37:28+00:00",
+   "price": 5500,
+   "reported": false,
+   "title": "Медведь Diesel Starbucks"
   }
  }
 }
