@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-13",
+ "last_report_day": "2026-12-14",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2913,7 +2913,7 @@
    "post_id": 8309,
    "posted": "2026-12-05T09:23:51+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8312:#ПРОДАНО": {
@@ -3003,7 +3003,7 @@
    "post_id": 8353,
    "posted": "2026-12-10T10:11:59+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8371:#ПРОДАНО": {
@@ -7503,7 +7503,7 @@
    "post_id": 7225,
    "posted": "2026-12-04T18:15:09+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:7226:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -7530,7 +7530,7 @@
    "post_id": 7230,
    "posted": "2026-12-05T13:28:01+00:00",
    "price": 14990,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Valentino Garavani Open VLTN Star Low-Top"
   },
   "amahasla:7231:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -7593,7 +7593,7 @@
    "post_id": 7259,
    "posted": "2026-12-09T10:31:01+00:00",
    "price": 11490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "amahasla:7261:Кроссовки Nike x Undercover Air Force 1 Low SP": {
@@ -7629,7 +7629,7 @@
    "post_id": 7269,
    "posted": "2026-12-10T15:58:01+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Shiny Glossy"
   },
   "amahasla:7270:Пуховик Guess Logo": {
@@ -7638,7 +7638,7 @@
    "post_id": 7270,
    "posted": "2026-12-10T17:51:01+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo"
   },
   "amahasla:7272:Пуховик Armani Exchange Icon Period": {
@@ -7647,7 +7647,7 @@
    "post_id": 7272,
    "posted": "2026-12-11T09:19:01+00:00",
    "price": 11490,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Armani Exchange Icon Period"
   },
   "amahasla:7284:Кроссовки Valentino Garavani Open Skate": {
@@ -7665,7 +7665,7 @@
    "post_id": 7286,
    "posted": "2026-12-12T18:05:00+00:00",
    "price": 15990,
-   "reported": false,
+   "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -9978,7 +9978,7 @@
    "post_id": 3895,
    "posted": "2026-11-26T18:34:35+00:00",
    "price": 26000,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela replica OG"
   },
   "gekonstore:3905:Maison margiela replica burgundy": {
@@ -10005,7 +10005,7 @@
    "post_id": 3918,
    "posted": "2026-12-02T11:32:38+00:00",
    "price": 22000,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela replica"
   },
   "gekonstore:3920:Maison margiela retro fit": {
@@ -10014,7 +10014,7 @@
    "post_id": 3920,
    "posted": "2026-12-02T18:00:54+00:00",
    "price": 19000,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela retro fit"
   },
   "gekonstore:3925:Куртка Dolce & Gabbana": {
@@ -10023,7 +10023,7 @@
    "post_id": 3925,
    "posted": "2026-12-05T20:15:01+00:00",
    "price": 43000,
-   "reported": false,
+   "reported": true,
    "title": "Куртка Dolce & Gabbana"
   },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
@@ -10422,6 +10422,15 @@
    "reported": true,
    "title": "Хайтопы Giuseppe Zanotti Black"
   },
+  "rusclothing:21625:Undercover Perfect Day FW16": {
+   "channel": "rusclothing",
+   "detected": "2026-12-14T14:33:32.625821+00:00",
+   "post_id": 21625,
+   "posted": "2026-11-26T10:07:03+00:00",
+   "price": 25000,
+   "reported": true,
+   "title": "Undercover Perfect Day FW16"
+  },
   "rusclothing:21703:Хайтопы Giuseppe Zanotti": {
    "channel": "rusclothing",
    "detected": "2026-11-28T21:58:54.919186+00:00",
@@ -10671,7 +10680,7 @@
    "post_id": 22433,
    "posted": "2026-12-12T13:49:02+00:00",
    "price": 4500,
-   "reported": false,
+   "reported": true,
    "title": "Браслет Isabel Marant H&M"
   },
   "rusclothing:22480:Кольцо D&G": {
@@ -10698,7 +10707,7 @@
    "post_id": 22515,
    "posted": "2026-12-13T10:02:59+00:00",
    "price": 6000,
-   "reported": false,
+   "reported": true,
    "title": "Браслет D&G"
   }
  }
