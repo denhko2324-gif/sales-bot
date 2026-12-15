@@ -7479,6 +7479,15 @@
    "reported": true,
    "title": "Пуховик Diesel"
   },
+  "amahasla:7204:Пуховик Guess Logo": {
+   "channel": "amahasla",
+   "detected": "2026-12-15T20:49:07.939079+00:00",
+   "post_id": 7204,
+   "posted": "2026-12-02T15:23:13+00:00",
+   "price": 12490,
+   "reported": false,
+   "title": "Пуховик Guess Logo"
+  },
   "amahasla:7205:Пуховик Versace Jeans": {
    "channel": "amahasla",
    "detected": "2026-12-10T18:05:13.119946+00:00",
@@ -10862,6 +10871,15 @@
    "price": 5500,
    "reported": true,
    "title": "Медведь Diesel Starbucks"
+  },
+  "rusclothing:22573:Подвеска D&G": {
+   "channel": "rusclothing",
+   "detected": "2026-12-15T20:49:07.939079+00:00",
+   "post_id": 22573,
+   "posted": "2026-12-15T19:40:54+00:00",
+   "price": 13000,
+   "reported": false,
+   "title": "Подвеска D&G"
   }
  }
 }
