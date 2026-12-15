@@ -7380,6 +7380,15 @@
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
+  "amahasla:7185:Кроссовки Jimmy Choo Double High": {
+   "channel": "amahasla",
+   "detected": "2026-12-15T19:30:13.395259+00:00",
+   "post_id": 7185,
+   "posted": "2026-11-30T09:57:18+00:00",
+   "price": 10490,
+   "reported": false,
+   "title": "Кроссовки Jimmy Choo Double High"
+  },
   "amahasla:7191:Пуховик Calvin Klein cK": {
    "channel": "amahasla",
    "detected": "2026-12-08T08:10:14.733153+00:00",
@@ -7632,6 +7641,15 @@
    "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
+  "amahasla:7240:Кеды McQ Alexander McQueen Swallow Low Plimsoll": {
+   "channel": "amahasla",
+   "detected": "2026-12-15T19:30:13.395259+00:00",
+   "post_id": 7240,
+   "posted": "2026-12-07T08:25:06+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Кеды McQ Alexander McQueen Swallow Low Plimsoll"
+  },
   "amahasla:7242:Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»": {
    "channel": "amahasla",
    "detected": "2026-12-11T23:54:35.827482+00:00",
@@ -7748,6 +7766,33 @@
    "price": 12990,
    "reported": true,
    "title": "Пуховик Emporio Armani"
+  },
+  "amahasla:7295:Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»": {
+   "channel": "amahasla",
+   "detected": "2026-12-15T19:30:13.395259+00:00",
+   "post_id": 7295,
+   "posted": "2026-12-13T17:47:01+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
+  },
+  "amahasla:7302:Кроссовки Jimmy Choo Belgravia High": {
+   "channel": "amahasla",
+   "detected": "2026-12-15T19:30:13.395259+00:00",
+   "post_id": 7302,
+   "posted": "2026-12-14T13:59:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Кроссовки Jimmy Choo Belgravia High"
+  },
+  "amahasla:7306:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-15T19:30:13.395259+00:00",
+   "post_id": 7306,
+   "posted": "2026-12-15T07:32:01+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
