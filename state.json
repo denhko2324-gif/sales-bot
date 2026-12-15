@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-14",
+ "last_report_day": "2026-12-15",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2877,7 +2877,7 @@
    "post_id": 8300,
    "posted": "2026-12-04T10:17:02+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8303:#ПРОДАНО": {
@@ -2976,7 +2976,7 @@
    "post_id": 8319,
    "posted": "2026-12-06T14:11:33+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8321:#ПРОДАНО": {
@@ -4578,7 +4578,7 @@
    "post_id": 6601,
    "posted": "2026-09-21T10:01:51+00:00",
    "price": 13490,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:6603:Часы Dolce & Gabbana D&G Crystal": {
@@ -6342,7 +6342,7 @@
    "post_id": 6953,
    "posted": "2026-11-02T14:35:07+00:00",
    "price": 7490,
-   "reported": false,
+   "reported": true,
    "title": "Рубашка Dolce & Gabbana D&G RUSSIA"
   },
   "amahasla:6958:Пуховик Calvin Klein cK": {
@@ -6441,7 +6441,7 @@
    "post_id": 6972,
    "posted": "2026-11-05T11:06:01+00:00",
    "price": 13490,
-   "reported": false,
+   "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "amahasla:6973:Пуховик Diesel": {
@@ -7287,7 +7287,7 @@
    "post_id": 7166,
    "posted": "2026-11-27T15:35:41+00:00",
    "price": 49990,
-   "reported": false,
+   "reported": true,
    "title": "Dolce & Gabbana Runway «Hybrid» Sleeve Knit Jacket AW08"
   },
   "amahasla:7168:Пуховик Calvin Klein cK Glossy": {
@@ -7620,7 +7620,7 @@
    "post_id": 7236,
    "posted": "2026-12-06T12:01:59+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "amahasla:7239:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -7737,7 +7737,7 @@
    "post_id": 7293,
    "posted": "2026-12-13T15:16:01+00:00",
    "price": 10790,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Diesel"
   },
   "amahasla:7294:Пуховик Emporio Armani": {
@@ -7746,7 +7746,7 @@
    "post_id": 7294,
    "posted": "2026-12-13T16:27:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Emporio Armani"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -10518,7 +10518,7 @@
    "post_id": 21665,
    "posted": "2026-11-27T12:39:16+00:00",
    "price": 11000,
-   "reported": false,
+   "reported": true,
    "title": "Adidas Yohji Yamamoto Y-3"
   },
   "rusclothing:21703:Хайтопы Giuseppe Zanotti": {
@@ -10806,7 +10806,7 @@
    "post_id": 22533,
    "posted": "2026-12-13T15:37:28+00:00",
    "price": 5500,
-   "reported": false,
+   "reported": true,
    "title": "Медведь Diesel Starbucks"
   }
  }
