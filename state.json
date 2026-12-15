@@ -10800,6 +10800,15 @@
    "reported": true,
    "title": "Браслет D&G"
   },
+  "rusclothing:22528:Браслет Givenchy Flex 18": {
+   "channel": "rusclothing",
+   "detected": "2026-12-15T18:09:14.922358+00:00",
+   "post_id": 22528,
+   "posted": "2026-12-13T13:10:31+00:00",
+   "price": 7500,
+   "reported": false,
+   "title": "Браслет Givenchy Flex 18"
+  },
   "rusclothing:22533:Медведь Diesel Starbucks": {
    "channel": "rusclothing",
    "detected": "2026-12-14T20:28:50.587814+00:00",
