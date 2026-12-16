@@ -7803,6 +7803,15 @@
    "reported": false,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
+  "amahasla:7317:Кроссовки Nike x Undercover Air Force 1 Low SP": {
+   "channel": "amahasla",
+   "detected": "2026-12-16T12:20:13.598638+00:00",
+   "post_id": 7317,
+   "posted": "2026-12-16T09:02:01+00:00",
+   "price": 7990,
+   "reported": false,
+   "title": "Кроссовки Nike x Undercover Air Force 1 Low SP"
+  },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
    "detected": null,
@@ -10071,6 +10080,15 @@
    "reported": true,
    "title": "Куртка Dolce & Gabbana"
   },
+  "gekonstore:3874:Maison margiela replica bubble": {
+   "channel": "gekonstore",
+   "detected": "2026-12-16T12:20:13.598638+00:00",
+   "post_id": 3874,
+   "posted": "2026-11-12T09:03:53+00:00",
+   "price": 18000,
+   "reported": false,
+   "title": "Maison margiela replica bubble"
+  },
   "gekonstore:3875:Пуховик Polo ralph lauren": {
    "channel": "gekonstore",
    "detected": "2026-11-29T10:22:49.205901+00:00",
@@ -10880,6 +10898,15 @@
    "price": null,
    "reported": false,
    "title": "Сумка Chanel Kremlin"
+  },
+  "rusclothing:22568:Плюшевый лев Givenchy": {
+   "channel": "rusclothing",
+   "detected": "2026-12-16T12:20:13.598638+00:00",
+   "post_id": 22568,
+   "posted": "2026-12-15T18:43:29+00:00",
+   "price": 12500,
+   "reported": false,
+   "title": "Плюшевый лев Givenchy"
   },
   "rusclothing:22573:Подвеска D&G": {
    "channel": "rusclothing",
