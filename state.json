@@ -10943,6 +10943,15 @@
    "price": 21000,
    "reported": true,
    "title": "Свитер Chanel Uniform"
+  },
+  "rusclothing:22598:Ремень Dolce & Gabbana": {
+   "channel": "rusclothing",
+   "detected": "2026-12-16T15:06:59.588303+00:00",
+   "post_id": 22598,
+   "posted": "2026-12-16T11:59:02+00:00",
+   "price": 7000,
+   "reported": false,
+   "title": "Ремень Dolce & Gabbana"
   }
  }
 }
