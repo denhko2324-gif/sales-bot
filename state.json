@@ -11033,6 +11033,24 @@
    "price": 7000,
    "reported": false,
    "title": "Ремень Dolce & Gabbana"
+  },
+  "rusclothing:22620:Кеды Gucci Studded Blue": {
+   "channel": "rusclothing",
+   "detected": "2026-12-17T08:31:13.089115+00:00",
+   "post_id": 22620,
+   "posted": "2026-12-17T05:45:21+00:00",
+   "price": 9000,
+   "reported": false,
+   "title": "Кеды Gucci Studded Blue"
+  },
+  "rusclothing:22628:Зимние трансформеры Prada": {
+   "channel": "rusclothing",
+   "detected": "2026-12-17T08:31:13.089115+00:00",
+   "post_id": 22628,
+   "posted": "2026-12-17T07:03:37+00:00",
+   "price": 14500,
+   "reported": false,
+   "title": "Зимние трансформеры Prada"
   }
  }
 }
