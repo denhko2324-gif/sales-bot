@@ -11078,6 +11078,15 @@
    "price": 11000,
    "reported": true,
    "title": "Dolce&Gabbana Portofino"
+  },
+  "rusclothing:22663:Хайтопы Versace Versus": {
+   "channel": "rusclothing",
+   "detected": "2026-12-17T16:44:22.719163+00:00",
+   "post_id": 22663,
+   "posted": "2026-12-17T13:16:20+00:00",
+   "price": 12000,
+   "reported": false,
+   "title": "Хайтопы Versace Versus"
   }
  }
 }
