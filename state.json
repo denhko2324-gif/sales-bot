@@ -10935,6 +10935,15 @@
    "reported": true,
    "title": "Браслет Isabel Marant H&M"
   },
+  "rusclothing:22470:Кольцо D&G": {
+   "channel": "rusclothing",
+   "detected": "2026-12-17T12:01:25.676741+00:00",
+   "post_id": 22470,
+   "posted": "2026-12-12T15:59:29+00:00",
+   "price": 8000,
+   "reported": false,
+   "title": "Кольцо D&G"
+  },
   "rusclothing:22480:Кольцо D&G": {
    "channel": "rusclothing",
    "detected": "2026-12-12T18:41:10.007639+00:00",
