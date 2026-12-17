@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-16",
+ "last_report_day": "2026-12-17",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2579,6 +2579,15 @@
    "detected": null,
    "post_id": 8162,
    "posted": "2026-11-26T08:26:14+00:00",
+   "price": null,
+   "reported": true,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8163:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-17T12:52:16.876225+00:00",
+   "post_id": 8163,
+   "posted": "2026-11-26T08:45:44+00:00",
    "price": null,
    "reported": true,
    "title": "#ПРОДАНО"
@@ -6891,7 +6900,7 @@
    "post_id": 7074,
    "posted": "2026-11-17T12:47:02+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Diesel"
   },
   "amahasla:7078:Пуховик Adidas Originals Down Regen": {
@@ -7071,7 +7080,7 @@
    "post_id": 7104,
    "posted": "2026-11-21T10:40:10+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Худи Dolce & Gabbana Milano"
   },
   "amahasla:7106:Пуховик Armani Exchange Icon Period": {
@@ -7287,7 +7296,7 @@
    "post_id": 7161,
    "posted": "2026-11-26T18:16:01+00:00",
    "price": 16990,
-   "reported": false,
+   "reported": true,
    "title": "Зип-Худи Stone Island"
   },
   "amahasla:7163:Худи Dolce & Gabbana DGFAMILY": {
@@ -7422,7 +7431,7 @@
    "post_id": 7190,
    "posted": "2026-11-30T16:30:43+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "amahasla:7191:Пуховик Calvin Klein cK": {
@@ -7674,7 +7683,7 @@
    "post_id": 7235,
    "posted": "2026-12-06T10:36:01+00:00",
    "price": 17990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Maison Margiela x Reebok Classic Leather Tabi High"
   },
   "amahasla:7236:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -7809,7 +7818,7 @@
    "post_id": 7289,
    "posted": "2026-12-13T11:23:01+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Armani Exchange Icon Period"
   },
   "amahasla:7293:Пуховик Diesel": {
@@ -7854,7 +7863,7 @@
    "post_id": 7304,
    "posted": "2026-12-14T16:12:01+00:00",
    "price": 13990,
-   "reported": false,
+   "reported": true,
    "title": "Cinzia Araia Rubber Sole"
   },
   "amahasla:7305:Кроссовки Jimmy Choo Belgravia High": {
@@ -7863,7 +7872,7 @@
    "post_id": 7305,
    "posted": "2026-12-14T17:46:01+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Jimmy Choo Belgravia High"
   },
   "amahasla:7306:Бомбер Diesel W-Burkisk Alaska": {
@@ -7881,7 +7890,7 @@
    "post_id": 7311,
    "posted": "2026-12-15T13:08:01+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Diesel"
   },
   "amahasla:7317:Кроссовки Nike x Undercover Air Force 1 Low SP": {
@@ -10941,7 +10950,7 @@
    "post_id": 22470,
    "posted": "2026-12-12T15:59:29+00:00",
    "price": 8000,
-   "reported": false,
+   "reported": true,
    "title": "Кольцо D&G"
   },
   "rusclothing:22480:Кольцо D&G": {
@@ -11040,7 +11049,7 @@
    "post_id": 22598,
    "posted": "2026-12-16T11:59:02+00:00",
    "price": 7000,
-   "reported": false,
+   "reported": true,
    "title": "Ремень Dolce & Gabbana"
   },
   "rusclothing:22620:Кеды Gucci Studded Blue": {
@@ -11049,7 +11058,7 @@
    "post_id": 22620,
    "posted": "2026-12-17T05:45:21+00:00",
    "price": 9000,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Gucci Studded Blue"
   },
   "rusclothing:22628:Зимние трансформеры Prada": {
@@ -11058,8 +11067,17 @@
    "post_id": 22628,
    "posted": "2026-12-17T07:03:37+00:00",
    "price": 14500,
-   "reported": false,
+   "reported": true,
    "title": "Зимние трансформеры Prada"
+  },
+  "rusclothing:22636:Dolce&Gabbana Portofino": {
+   "channel": "rusclothing",
+   "detected": "2026-12-17T12:52:16.876225+00:00",
+   "post_id": 22636,
+   "posted": "2026-12-17T09:22:17+00:00",
+   "price": 11000,
+   "reported": true,
+   "title": "Dolce&Gabbana Portofino"
   }
  }
 }
