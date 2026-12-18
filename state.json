@@ -11240,6 +11240,24 @@
    "price": 12000,
    "reported": false,
    "title": "Хайтопы Versace Versus"
+  },
+  "rusclothing:22695:Хайтопы Gucci Snake Silver": {
+   "channel": "rusclothing",
+   "detected": "2026-12-18T09:51:23.234814+00:00",
+   "post_id": 22695,
+   "posted": "2026-12-17T17:19:46+00:00",
+   "price": 13000,
+   "reported": false,
+   "title": "Хайтопы Gucci Snake Silver"
+  },
+  "rusclothing:22708:Сумка D&G Cargo Zip": {
+   "channel": "rusclothing",
+   "detected": "2026-12-18T09:51:23.234814+00:00",
+   "post_id": 22708,
+   "posted": "2026-12-18T09:18:21+00:00",
+   "price": 14000,
+   "reported": false,
+   "title": "Сумка D&G Cargo Zip"
   }
  }
 }
