@@ -3042,6 +3042,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8335:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-18T16:20:17.726984+00:00",
+   "post_id": 8335,
+   "posted": "2026-12-08T15:08:37+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8336:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": "2026-12-08T21:37:26.267819+00:00",
