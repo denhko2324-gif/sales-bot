@@ -5760,6 +5760,15 @@
    "reported": true,
    "title": "Свитшот Stone Island"
   },
+  "amahasla:6826:Пуховик Dolce & Gabbana Logo": {
+   "channel": "amahasla",
+   "detected": "2026-12-18T22:15:23.976382+00:00",
+   "post_id": 6826,
+   "posted": "2026-10-17T12:45:07+00:00",
+   "price": 15990,
+   "reported": false,
+   "title": "Пуховик Dolce & Gabbana Logo"
+  },
   "amahasla:6827:Куртка Guess Logo": {
    "channel": "amahasla",
    "detected": null,
@@ -7317,6 +7326,15 @@
    "reported": true,
    "title": "Пуховик Armani Exchange Icon Period"
   },
+  "amahasla:7150:Худи Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-18T22:15:23.976382+00:00",
+   "post_id": 7150,
+   "posted": "2026-11-25T13:59:01+00:00",
+   "price": 13990,
+   "reported": false,
+   "title": "Худи Stone Island"
+  },
   "amahasla:7151:Зип-Худи C.P. Company": {
    "channel": "amahasla",
    "detected": null,
@@ -7983,6 +8001,24 @@
    "reported": true,
    "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
   },
+  "amahasla:7298:Пуховик Guess Logo": {
+   "channel": "amahasla",
+   "detected": "2026-12-18T22:15:23.976382+00:00",
+   "post_id": 7298,
+   "posted": "2026-12-14T09:02:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Пуховик Guess Logo"
+  },
+  "amahasla:7300:Кроссовки Jimmy Choo Belgravia High": {
+   "channel": "amahasla",
+   "detected": "2026-12-18T22:15:23.976382+00:00",
+   "post_id": 7300,
+   "posted": "2026-12-14T11:14:01+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Кроссовки Jimmy Choo Belgravia High"
+  },
   "amahasla:7302:Кроссовки Jimmy Choo Belgravia High": {
    "channel": "amahasla",
    "detected": "2026-12-15T19:30:13.395259+00:00",
@@ -8072,6 +8108,15 @@
    "price": 10990,
    "reported": true,
    "title": "Пуховик Guess Shiny Glossy"
+  },
+  "amahasla:7336:Пуховик JustCavalli": {
+   "channel": "amahasla",
+   "detected": "2026-12-18T22:15:23.976382+00:00",
+   "post_id": 7336,
+   "posted": "2026-12-18T09:08:01+00:00",
+   "price": 14990,
+   "reported": false,
+   "title": "Пуховик JustCavalli"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
