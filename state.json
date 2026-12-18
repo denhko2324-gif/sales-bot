@@ -10998,6 +10998,15 @@
    "reported": true,
    "title": "Зип Худи Ami Gap"
   },
+  "rusclothing:22102:Худи Isabel Marant H&M 2013": {
+   "channel": "rusclothing",
+   "detected": "2026-12-18T20:37:52.965761+00:00",
+   "post_id": 22102,
+   "posted": "2026-12-06T15:48:44+00:00",
+   "price": 5500,
+   "reported": false,
+   "title": "Худи Isabel Marant H&M 2013"
+  },
   "rusclothing:22130:Парфюм Yohji Yamamoto": {
    "channel": "rusclothing",
    "detected": "2026-12-08T15:52:09.566250+00:00",
@@ -11285,6 +11294,15 @@
    "price": 12000,
    "reported": true,
    "title": "Хайтопы Versace Versus"
+  },
+  "rusclothing:22687:Adidas Alexander Wang Futureshell": {
+   "channel": "rusclothing",
+   "detected": "2026-12-18T20:37:52.965761+00:00",
+   "post_id": 22687,
+   "posted": "2026-12-17T16:26:37+00:00",
+   "price": 11000,
+   "reported": false,
+   "title": "Adidas Alexander Wang Futureshell"
   },
   "rusclothing:22695:Хайтопы Gucci Snake Silver": {
    "channel": "rusclothing",
