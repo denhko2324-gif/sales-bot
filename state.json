@@ -1755,6 +1755,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:7699:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-18T14:23:41.629017+00:00",
+   "post_id": 7699,
+   "posted": "2026-10-08T15:08:36+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:7705:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": null,
@@ -11231,6 +11240,15 @@
    "price": 11000,
    "reported": true,
    "title": "Dolce&Gabbana Portofino"
+  },
+  "rusclothing:22654:Adidas Jeremy Scott Wings Money": {
+   "channel": "rusclothing",
+   "detected": "2026-12-18T14:23:41.629017+00:00",
+   "post_id": 22654,
+   "posted": "2026-12-17T11:43:05+00:00",
+   "price": 15000,
+   "reported": false,
+   "title": "Adidas Jeremy Scott Wings Money"
   },
   "rusclothing:22663:Хайтопы Versace Versus": {
    "channel": "rusclothing",
