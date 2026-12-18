@@ -10917,6 +10917,15 @@
    "reported": true,
    "title": "Шуба Moschino H&M Jeremy Scott"
   },
+  "rusclothing:21882:Ремень Diesel USA flag": {
+   "channel": "rusclothing",
+   "detected": "2026-12-18T19:24:28.306328+00:00",
+   "post_id": 21882,
+   "posted": "2026-12-02T17:32:14+00:00",
+   "price": 6500,
+   "reported": false,
+   "title": "Ремень Diesel USA flag"
+  },
   "rusclothing:21979:Часы D&G": {
    "channel": "rusclothing",
    "detected": "2026-12-10T07:57:32.885214+00:00",
