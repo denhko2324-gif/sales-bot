@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-17",
+ "last_report_day": "2026-12-18",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -1608,7 +1608,7 @@
    "post_id": 7580,
    "posted": "2026-09-30T11:13:08+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:7586:#ПРОДАНО": {
@@ -2382,7 +2382,7 @@
    "post_id": 8034,
    "posted": "2026-11-15T17:20:41+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8035:#ПРОДАНО": {
@@ -4479,7 +4479,7 @@
    "post_id": 6581,
    "posted": "2026-09-18T09:20:07+00:00",
    "price": 7990,
-   "reported": false,
+   "reported": true,
    "title": "Джинсы Dolce & Gabbana D&G Distressed Archive"
   },
   "amahasla:6583:Свитшот Adidas Y-3 Yohji Yamamoto": {
@@ -4965,7 +4965,7 @@
    "post_id": 6685,
    "posted": "2026-10-01T10:45:11+00:00",
    "price": 15990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Valentino Garavani Open Skate"
   },
   "amahasla:6686:Пуховик Dolce & Gabbana Vintage": {
@@ -5613,7 +5613,7 @@
    "post_id": 6803,
    "posted": "2026-10-14T11:31:08+00:00",
    "price": 7990,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Valentino Dreamers"
   },
   "amahasla:6804:Пуховик Emporio Armani EA7": {
@@ -5982,7 +5982,7 @@
    "post_id": 6878,
    "posted": "2026-10-23T12:52:01+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Calvin Klein Iconica High-Top by Andy Warhol designed under Raf Simons"
   },
   "amahasla:6879:Бомбер Diesel W-Burkisk Alaska": {
@@ -6891,7 +6891,7 @@
    "post_id": 7049,
    "posted": "2026-11-15T11:51:59+00:00",
    "price": 15990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Nike Air Force 1 Independence Day"
   },
   "amahasla:7052:Пуховик Diesel Alaska": {
@@ -7305,7 +7305,7 @@
    "post_id": 7153,
    "posted": "2026-11-25T18:35:37+00:00",
    "price": 15990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик GU x Undercover"
   },
   "amahasla:7154:Худи Dolce & Gabbana": {
@@ -7377,7 +7377,7 @@
    "post_id": 7162,
    "posted": "2026-11-27T07:45:04+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Зип-Худи Dolce & Gabbana D&G"
   },
   "amahasla:7163:Худи Dolce & Gabbana DGFAMILY": {
@@ -7854,7 +7854,7 @@
    "post_id": 7268,
    "posted": "2026-12-10T13:44:39+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo Glossy"
   },
   "amahasla:7269:Пуховик Guess Shiny Glossy": {
@@ -7890,7 +7890,7 @@
    "post_id": 7278,
    "posted": "2026-12-11T15:59:01+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo"
   },
   "amahasla:7284:Кроссовки Valentino Garavani Open Skate": {
@@ -7917,7 +7917,7 @@
    "post_id": 7287,
    "posted": "2026-12-13T07:45:04+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
   },
   "amahasla:7289:Пуховик Armani Exchange Icon Period": {
@@ -7998,7 +7998,7 @@
    "post_id": 7310,
    "posted": "2026-12-15T12:19:01+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Куртка Dolce & Gabbana D&G"
   },
   "amahasla:7311:Пуховик Diesel": {
@@ -8016,7 +8016,7 @@
    "post_id": 7316,
    "posted": "2026-12-16T07:55:04+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Valentino Garavani Open Skate"
   },
   "amahasla:7317:Кроссовки Nike x Undercover Air Force 1 Low SP": {
@@ -8034,7 +8034,7 @@
    "post_id": 7327,
    "posted": "2026-12-17T10:27:01+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo"
   },
   "amahasla:7330:Пуховик Guess Shiny Glossy": {
@@ -8043,7 +8043,7 @@
    "post_id": 7330,
    "posted": "2026-12-17T14:11:01+00:00",
    "price": 10990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Shiny Glossy"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -10239,7 +10239,7 @@
    "post_id": 3772,
    "posted": "2026-10-05T09:04:55+00:00",
    "price": 24000,
-   "reported": false,
+   "reported": true,
    "title": "Maison margiela replica"
   },
   "gekonstore:3773:Maison margiela replica paint black": {
@@ -11238,7 +11238,7 @@
    "post_id": 22663,
    "posted": "2026-12-17T13:16:20+00:00",
    "price": 12000,
-   "reported": false,
+   "reported": true,
    "title": "Хайтопы Versace Versus"
   },
   "rusclothing:22695:Хайтопы Gucci Snake Silver": {
@@ -11247,7 +11247,7 @@
    "post_id": 22695,
    "posted": "2026-12-17T17:19:46+00:00",
    "price": 13000,
-   "reported": false,
+   "reported": true,
    "title": "Хайтопы Gucci Snake Silver"
   },
   "rusclothing:22708:Сумка D&G Cargo Zip": {
@@ -11256,7 +11256,7 @@
    "post_id": 22708,
    "posted": "2026-12-18T09:18:21+00:00",
    "price": 14000,
-   "reported": false,
+   "reported": true,
    "title": "Сумка D&G Cargo Zip"
   }
  }
