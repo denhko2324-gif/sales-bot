@@ -11285,6 +11285,15 @@
    "price": 14000,
    "reported": true,
    "title": "Сумка D&G Cargo Zip"
+  },
+  "rusclothing:22748:Ремень D&G A/W 2004": {
+   "channel": "rusclothing",
+   "detected": "2026-12-18T16:59:24.150461+00:00",
+   "post_id": 22748,
+   "posted": "2026-12-18T16:34:29+00:00",
+   "price": 7300,
+   "reported": false,
+   "title": "Ремень D&G A/W 2004"
   }
  }
 }
