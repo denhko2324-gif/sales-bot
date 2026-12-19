@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-18",
+ "last_report_day": "2026-12-19",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -1761,7 +1761,7 @@
    "post_id": 7699,
    "posted": "2026-10-08T15:08:36+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:7705:#ПРОДАНО": {
@@ -2823,7 +2823,7 @@
    "post_id": 8236,
    "posted": "2026-11-29T12:24:53+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8249:#ПРОДАНО": {
@@ -3057,7 +3057,7 @@
    "post_id": 8335,
    "posted": "2026-12-08T15:08:37+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8336:#ПРОДАНО": {
@@ -5766,7 +5766,7 @@
    "post_id": 6826,
    "posted": "2026-10-17T12:45:07+00:00",
    "price": 15990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Dolce & Gabbana Logo"
   },
   "amahasla:6827:Куртка Guess Logo": {
@@ -7332,7 +7332,7 @@
    "post_id": 7150,
    "posted": "2026-11-25T13:59:01+00:00",
    "price": 13990,
-   "reported": false,
+   "reported": true,
    "title": "Худи Stone Island"
   },
   "amahasla:7151:Зип-Худи C.P. Company": {
@@ -8007,7 +8007,7 @@
    "post_id": 7298,
    "posted": "2026-12-14T09:02:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Logo"
   },
   "amahasla:7300:Кроссовки Jimmy Choo Belgravia High": {
@@ -8016,7 +8016,7 @@
    "post_id": 7300,
    "posted": "2026-12-14T11:14:01+00:00",
    "price": 11490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Jimmy Choo Belgravia High"
   },
   "amahasla:7302:Кроссовки Jimmy Choo Belgravia High": {
@@ -8115,7 +8115,7 @@
    "post_id": 7336,
    "posted": "2026-12-18T09:08:01+00:00",
    "price": 14990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик JustCavalli"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -10977,7 +10977,7 @@
    "post_id": 21882,
    "posted": "2026-12-02T17:32:14+00:00",
    "price": 6500,
-   "reported": false,
+   "reported": true,
    "title": "Ремень Diesel USA flag"
   },
   "rusclothing:21979:Часы D&G": {
@@ -11049,7 +11049,7 @@
    "post_id": 22102,
    "posted": "2026-12-06T15:48:44+00:00",
    "price": 5500,
-   "reported": false,
+   "reported": true,
    "title": "Худи Isabel Marant H&M 2013"
   },
   "rusclothing:22130:Парфюм Yohji Yamamoto": {
@@ -11328,7 +11328,7 @@
    "post_id": 22654,
    "posted": "2026-12-17T11:43:05+00:00",
    "price": 15000,
-   "reported": false,
+   "reported": true,
    "title": "Adidas Jeremy Scott Wings Money"
   },
   "rusclothing:22663:Хайтопы Versace Versus": {
@@ -11346,7 +11346,7 @@
    "post_id": 22687,
    "posted": "2026-12-17T16:26:37+00:00",
    "price": 11000,
-   "reported": false,
+   "reported": true,
    "title": "Adidas Alexander Wang Futureshell"
   },
   "rusclothing:22695:Хайтопы Gucci Snake Silver": {
@@ -11373,7 +11373,7 @@
    "post_id": 22743,
    "posted": "2026-12-18T15:32:37+00:00",
    "price": 13000,
-   "reported": false,
+   "reported": true,
    "title": "Свитер Chanel Uniform"
   },
   "rusclothing:22748:Ремень D&G A/W 2004": {
@@ -11382,7 +11382,7 @@
    "post_id": 22748,
    "posted": "2026-12-18T16:34:29+00:00",
    "price": 7300,
-   "reported": false,
+   "reported": true,
    "title": "Ремень D&G A/W 2004"
   },
   "rusclothing:22771:Зимние Giuseppe Zanotti Camo": {
@@ -11391,7 +11391,7 @@
    "post_id": 22771,
    "posted": "2026-12-19T06:15:19+00:00",
    "price": 14000,
-   "reported": false,
+   "reported": true,
    "title": "Зимние Giuseppe Zanotti Camo"
   }
  }
