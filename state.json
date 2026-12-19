@@ -11384,6 +11384,15 @@
    "price": 7300,
    "reported": false,
    "title": "Ремень D&G A/W 2004"
+  },
+  "rusclothing:22771:Зимние Giuseppe Zanotti Camo": {
+   "channel": "rusclothing",
+   "detected": "2026-12-19T10:51:57.173228+00:00",
+   "post_id": 22771,
+   "posted": "2026-12-19T06:15:19+00:00",
+   "price": 14000,
+   "reported": false,
+   "title": "Зимние Giuseppe Zanotti Camo"
   }
  }
 }
