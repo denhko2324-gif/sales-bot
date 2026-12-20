@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-19",
+ "last_report_day": "2026-12-20",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -3093,7 +3093,7 @@
    "post_id": 8435,
    "posted": "2026-12-18T15:01:15+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "amahasla:6307:Лонгслив Stone Island Marina": {
@@ -6504,7 +6504,7 @@
    "post_id": 6963,
    "posted": "2026-11-04T10:47:01+00:00",
    "price": 16990,
-   "reported": false,
+   "reported": true,
    "title": "Зип-Худи Stone Island"
   },
   "amahasla:6964:Пуховик Tommy Jeans": {
@@ -7575,7 +7575,7 @@
    "post_id": 7187,
    "posted": "2026-11-30T14:11:40+00:00",
    "price": 10490,
-   "reported": false,
+   "reported": true,
    "title": "Зип-Худи CP Company"
   },
   "amahasla:7190:Бомбер Diesel W-Burkisk Alaska": {
@@ -7611,7 +7611,7 @@
    "post_id": 7193,
    "posted": "2026-12-01T12:23:01+00:00",
    "price": 7990,
-   "reported": false,
+   "reported": true,
    "title": "Ремень Dolce & Gabbana D&G Make It Your Own Way"
   },
   "amahasla:7195:Худи Dolce & Gabbana Logo Brown": {
@@ -8160,7 +8160,7 @@
    "post_id": 7349,
    "posted": "2026-12-19T12:06:01+00:00",
    "price": 13990,
-   "reported": false,
+   "reported": true,
    "title": "Зип-Худи Stone Island"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -9852,7 +9852,7 @@
    "post_id": 3599,
    "posted": "2026-06-22T12:00:01+00:00",
    "price": 29000,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Nike Lunar Force 1 Acronym Crimson"
   },
   "gekonstore:3600:Maison margiela replica high OG": {
