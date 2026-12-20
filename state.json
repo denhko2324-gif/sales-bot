@@ -3096,6 +3096,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8462:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-20T17:44:39.519672+00:00",
+   "post_id": 8462,
+   "posted": "2026-12-20T16:31:32+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "amahasla:6307:Лонгслив Stone Island Marina": {
    "channel": "amahasla",
    "detected": null,
@@ -11393,6 +11402,15 @@
    "price": 12000,
    "reported": true,
    "title": "Хайтопы Versace Versus"
+  },
+  "rusclothing:22671:Зимние Philipp Plein Skull": {
+   "channel": "rusclothing",
+   "detected": "2026-12-20T17:44:39.519672+00:00",
+   "post_id": 22671,
+   "posted": "2026-12-17T13:31:35+00:00",
+   "price": 23000,
+   "reported": false,
+   "title": "Зимние Philipp Plein Skull"
   },
   "rusclothing:22687:Adidas Alexander Wang Futureshell": {
    "channel": "rusclothing",
