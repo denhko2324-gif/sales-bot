@@ -11403,6 +11403,15 @@
    "reported": true,
    "title": "Свитер Chanel Uniform"
   },
+  "rusclothing:22593:Свитер Chanel Uniform": {
+   "channel": "rusclothing",
+   "detected": "2026-12-21T16:58:58.149193+00:00",
+   "post_id": 22593,
+   "posted": "2026-12-16T11:36:22+00:00",
+   "price": 15000,
+   "reported": false,
+   "title": "Свитер Chanel Uniform"
+  },
   "rusclothing:22598:Ремень Dolce & Gabbana": {
    "channel": "rusclothing",
    "detected": "2026-12-16T15:06:59.588303+00:00",
