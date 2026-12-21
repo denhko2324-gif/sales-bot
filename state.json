@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-20",
+ "last_report_day": "2026-12-21",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -3093,7 +3093,7 @@
    "post_id": 8413,
    "posted": "2026-12-15T12:17:24+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8435:#ПРОДАНО": {
@@ -3111,7 +3111,7 @@
    "post_id": 8462,
    "posted": "2026-12-20T16:31:32+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "amahasla:6307:Лонгслив Stone Island Marina": {
@@ -4587,7 +4587,7 @@
    "post_id": 6590,
    "posted": "2026-09-19T08:53:01+00:00",
    "price": 13490,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:6591:Свитшот Diesel Crewneck Zipped": {
@@ -7773,7 +7773,7 @@
    "post_id": 7215,
    "posted": "2026-12-03T17:06:01+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот C.P. Company"
   },
   "amahasla:7217:Пуховик Diesel": {
@@ -7800,7 +7800,7 @@
    "post_id": 7219,
    "posted": "2026-12-04T10:20:03+00:00",
    "price": 11490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Adidas BAPE x Superstar 80s “ABC Camo”"
   },
   "amahasla:7221:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -8196,7 +8196,7 @@
    "post_id": 7335,
    "posted": "2026-12-18T07:04:01+00:00",
    "price": 12990,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Vans Vault x Mastermind World Sk8-Hi Reissue VLT LX"
   },
   "amahasla:7336:Пуховик JustCavalli": {
@@ -11454,7 +11454,7 @@
    "post_id": 22671,
    "posted": "2026-12-17T13:31:35+00:00",
    "price": 23000,
-   "reported": false,
+   "reported": true,
    "title": "Зимние Philipp Plein Skull"
   },
   "rusclothing:22687:Adidas Alexander Wang Futureshell": {
@@ -11517,7 +11517,7 @@
    "post_id": 22818,
    "posted": "2026-12-19T16:31:32+00:00",
    "price": 18000,
-   "reported": false,
+   "reported": true,
    "title": "Свитер Chanel Uniform"
   },
   "rusclothing:22857:Adidas Jeremy Scott Wings": {
@@ -11526,7 +11526,7 @@
    "post_id": 22857,
    "posted": "2026-12-20T12:05:30+00:00",
    "price": 12500,
-   "reported": false,
+   "reported": true,
    "title": "Adidas Jeremy Scott Wings"
   }
  }
