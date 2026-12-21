@@ -4572,6 +4572,15 @@
    "reported": true,
    "title": "Худи Stone Island"
   },
+  "amahasla:6590:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-21T01:27:26.752640+00:00",
+   "post_id": 6590,
+   "posted": "2026-09-19T08:53:01+00:00",
+   "price": 13490,
+   "reported": false,
+   "title": "Свитшот Stone Island"
+  },
   "amahasla:6591:Свитшот Diesel Crewneck Zipped": {
    "channel": "amahasla",
    "detected": null,
@@ -7749,6 +7758,15 @@
    "reported": true,
    "title": "Худи Dolce & Gabbana Marlyn Monroe"
   },
+  "amahasla:7215:Свитшот C.P. Company": {
+   "channel": "amahasla",
+   "detected": "2026-12-21T01:27:26.752640+00:00",
+   "post_id": 7215,
+   "posted": "2026-12-03T17:06:01+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Свитшот C.P. Company"
+  },
   "amahasla:7217:Пуховик Diesel": {
    "channel": "amahasla",
    "detected": "2026-12-06T03:19:32.930058+00:00",
@@ -7766,6 +7784,15 @@
    "price": 10990,
    "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
+  "amahasla:7219:Кроссовки Adidas BAPE x Superstar 80s “ABC Camo”": {
+   "channel": "amahasla",
+   "detected": "2026-12-21T01:27:26.752640+00:00",
+   "post_id": 7219,
+   "posted": "2026-12-04T10:20:03+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Кроссовки Adidas BAPE x Superstar 80s “ABC Camo”"
   },
   "amahasla:7221:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
@@ -8153,6 +8180,15 @@
    "price": 10990,
    "reported": true,
    "title": "Пуховик Guess Shiny Glossy"
+  },
+  "amahasla:7335:Кеды Vans Vault x Mastermind World Sk8-Hi Reissue VLT LX": {
+   "channel": "amahasla",
+   "detected": "2026-12-21T01:27:26.752640+00:00",
+   "post_id": 7335,
+   "posted": "2026-12-18T07:04:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Кеды Vans Vault x Mastermind World Sk8-Hi Reissue VLT LX"
   },
   "amahasla:7336:Пуховик JustCavalli": {
    "channel": "amahasla",
