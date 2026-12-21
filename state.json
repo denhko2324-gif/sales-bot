@@ -10602,6 +10602,15 @@
    "reported": true,
    "title": "Куртка Dolce & Gabbana"
   },
+  "gekonstore:3964:Пуховик C.P Company FGF Goggle Down Jacket": {
+   "channel": "gekonstore",
+   "detected": "2026-12-21T15:23:15.892425+00:00",
+   "post_id": 3964,
+   "posted": "2026-12-21T09:20:23+00:00",
+   "price": 47000,
+   "reported": false,
+   "title": "Пуховик C.P Company FGF Goggle Down Jacket"
+  },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
    "channel": "passageekb",
    "detected": null,
