@@ -4545,6 +4545,15 @@
    "reported": true,
    "title": "Джинсы Dolce & Gabbana D&G Distressed Archive"
   },
+  "amahasla:6582:Шорты Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-22T21:26:29.247776+00:00",
+   "post_id": 6582,
+   "posted": "2026-09-18T10:56:02+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "Шорты Stone Island"
+  },
   "amahasla:6583:Свитшот Adidas Y-3 Yohji Yamamoto": {
    "channel": "amahasla",
    "detected": null,
@@ -5543,6 +5552,15 @@
    "price": 12490,
    "reported": true,
    "title": "Свитшот Stone Island"
+  },
+  "amahasla:6771:Лонгслив Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-22T21:26:29.247776+00:00",
+   "post_id": 6771,
+   "posted": "2026-10-11T11:01:27+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Лонгслив Stone Island"
   },
   "amahasla:6776:Свитшот Stone Island": {
    "channel": "amahasla",
@@ -7983,6 +8001,15 @@
    "reported": true,
    "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
   },
+  "amahasla:7263:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-22T21:26:29.247776+00:00",
+   "post_id": 7263,
+   "posted": "2026-12-09T16:07:01+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
   "amahasla:7266:Кроссовки Alejandro Ingelmo Camo Calf Hair High-Top": {
    "channel": "amahasla",
    "detected": "2026-12-10T18:05:13.119946+00:00",
@@ -8108,6 +8135,15 @@
    "price": 12990,
    "reported": true,
    "title": "Пуховик Guess Logo"
+  },
+  "amahasla:7299:Кроссовки Versace Camo High-Top": {
+   "channel": "amahasla",
+   "detected": "2026-12-22T21:26:29.247776+00:00",
+   "post_id": 7299,
+   "posted": "2026-12-14T10:06:01+00:00",
+   "price": 15990,
+   "reported": false,
+   "title": "Кроссовки Versace Camo High-Top"
   },
   "amahasla:7300:Кроссовки Jimmy Choo Belgravia High": {
    "channel": "amahasla",
@@ -8235,6 +8271,15 @@
    "reported": true,
    "title": "Зип-Худи Stone Island"
   },
+  "amahasla:7354:Кроссовки Nike Air Force 1 Mid Off-White": {
+   "channel": "amahasla",
+   "detected": "2026-12-22T21:26:29.247776+00:00",
+   "post_id": 7354,
+   "posted": "2026-12-20T07:35:04+00:00",
+   "price": 14990,
+   "reported": false,
+   "title": "Кроссовки Nike Air Force 1 Mid Off-White"
+  },
   "amahasla:7370:Пуховик Dolce & Gabbana D&G": {
    "channel": "amahasla",
    "detected": "2026-12-22T11:57:38.615928+00:00",
@@ -8243,6 +8288,15 @@
    "price": 17990,
    "reported": true,
    "title": "Пуховик Dolce & Gabbana D&G"
+  },
+  "amahasla:7373:Бомбер Diesel W-Burkisk Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-22T21:26:29.247776+00:00",
+   "post_id": 7373,
+   "posted": "2026-12-22T13:01:01+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Бомбер Diesel W-Burkisk Alaska"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
