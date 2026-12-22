@@ -10647,6 +10647,15 @@
    "reported": true,
    "title": "Худи Number (N)ine Fender 2005AW"
   },
+  "gekonstore:3929:Куртка Dolce & Gabbana": {
+   "channel": "gekonstore",
+   "detected": "2026-12-22T16:14:53.149021+00:00",
+   "post_id": 3929,
+   "posted": "2026-12-06T18:30:01+00:00",
+   "price": 48000,
+   "reported": false,
+   "title": "Куртка Dolce & Gabbana"
+  },
   "gekonstore:3964:Пуховик C.P Company FGF Goggle Down Jacket": {
    "channel": "gekonstore",
    "detected": "2026-12-21T15:23:15.892425+00:00",
