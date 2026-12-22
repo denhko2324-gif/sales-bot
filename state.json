@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-21",
+ "last_report_day": "2026-12-22",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -3084,7 +3084,7 @@
    "post_id": 8365,
    "posted": "2026-12-11T12:40:21+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8371:#ПРОДАНО": {
@@ -7953,7 +7953,7 @@
    "post_id": 7257,
    "posted": "2026-12-09T07:35:07+00:00",
    "price": 7790,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Nike x Undercover Air Force 1 Low SP"
   },
   "amahasla:7259:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
@@ -8241,7 +8241,7 @@
    "post_id": 7370,
    "posted": "2026-12-22T09:04:01+00:00",
    "price": 17990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Dolce & Gabbana D&G"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -10356,7 +10356,7 @@
    "post_id": 3733,
    "posted": "2026-09-09T14:19:29+00:00",
    "price": 24000,
-   "reported": false,
+   "reported": true,
    "title": "Джинсы Number (N)ine SS02 Poem Patchwork"
   },
   "gekonstore:3738:Maison margiela evolution": {
@@ -10644,7 +10644,7 @@
    "post_id": 3927,
    "posted": "2026-12-06T13:05:36+00:00",
    "price": 39900,
-   "reported": false,
+   "reported": true,
    "title": "Худи Number (N)ine Fender 2005AW"
   },
   "gekonstore:3964:Пуховик C.P Company FGF Goggle Down Jacket": {
@@ -10653,7 +10653,7 @@
    "post_id": 3964,
    "posted": "2026-12-21T09:20:23+00:00",
    "price": 47000,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик C.P Company FGF Goggle Down Jacket"
   },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
@@ -11454,7 +11454,7 @@
    "post_id": 22593,
    "posted": "2026-12-16T11:36:22+00:00",
    "price": 15000,
-   "reported": false,
+   "reported": true,
    "title": "Свитер Chanel Uniform"
   },
   "rusclothing:22598:Ремень Dolce & Gabbana": {
@@ -11499,7 +11499,7 @@
    "post_id": 22649,
    "posted": "2026-12-17T11:06:21+00:00",
    "price": 14500,
-   "reported": false,
+   "reported": true,
    "title": "Браслет Dsquared2 Jesus"
   },
   "rusclothing:22654:Adidas Jeremy Scott Wings Money": {
