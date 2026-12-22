@@ -8226,6 +8226,15 @@
    "reported": true,
    "title": "Зип-Худи Stone Island"
   },
+  "amahasla:7370:Пуховик Dolce & Gabbana D&G": {
+   "channel": "amahasla",
+   "detected": "2026-12-22T11:57:38.615928+00:00",
+   "post_id": 7370,
+   "posted": "2026-12-22T09:04:01+00:00",
+   "price": 17990,
+   "reported": false,
+   "title": "Пуховик Dolce & Gabbana D&G"
+  },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
    "detected": null,
