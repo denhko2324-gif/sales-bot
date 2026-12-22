@@ -9999,6 +9999,15 @@
    "reported": true,
    "title": "Футболка Maison margiela"
   },
+  "gekonstore:3617:Толстовка Number (N)ine ss05 \"nightcrawler\" 3 pocket OG": {
+   "channel": "gekonstore",
+   "detected": "2026-12-22T18:22:56.799156+00:00",
+   "post_id": 3617,
+   "posted": "2026-07-03T13:04:09+00:00",
+   "price": 32000,
+   "reported": false,
+   "title": "Толстовка Number (N)ine ss05 \"nightcrawler\" 3 pocket OG"
+  },
   "gekonstore:3619:Свитер Number (N)ine “The High Streets” AW 2005": {
    "channel": "gekonstore",
    "detected": null,
@@ -10665,6 +10674,15 @@
    "reported": true,
    "title": "Пуховик C.P Company FGF Goggle Down Jacket"
   },
+  "gekonstore:3968:Maison margiela replica paint": {
+   "channel": "gekonstore",
+   "detected": "2026-12-22T18:22:56.799156+00:00",
+   "post_id": 3968,
+   "posted": "2026-12-22T14:03:34+00:00",
+   "price": 29000,
+   "reported": false,
+   "title": "Maison margiela replica paint"
+  },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
    "channel": "passageekb",
    "detected": null,
@@ -11222,6 +11240,15 @@
    "price": 5500,
    "reported": true,
    "title": "Худи Isabel Marant H&M 2013"
+  },
+  "rusclothing:22120:Зипка Chanel Uniform": {
+   "channel": "rusclothing",
+   "detected": "2026-12-22T18:22:56.799156+00:00",
+   "post_id": 22120,
+   "posted": "2026-12-06T17:45:50+00:00",
+   "price": 12500,
+   "reported": false,
+   "title": "Зипка Chanel Uniform"
   },
   "rusclothing:22130:Парфюм Yohji Yamamoto": {
    "channel": "rusclothing",
