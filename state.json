@@ -11645,6 +11645,15 @@
    "price": 12500,
    "reported": true,
    "title": "Adidas Jeremy Scott Wings"
+  },
+  "rusclothing:23010:Ремень Dolce Gabbana": {
+   "channel": "rusclothing",
+   "detected": "2026-12-22T20:56:53.408941+00:00",
+   "post_id": 23010,
+   "posted": "2026-12-22T17:40:20+00:00",
+   "price": 5500,
+   "reported": false,
+   "title": "Ремень Dolce Gabbana"
   }
  }
 }
