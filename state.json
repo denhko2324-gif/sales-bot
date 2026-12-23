@@ -11718,6 +11718,15 @@
    "reported": true,
    "title": "Свитер Chanel Uniform"
   },
+  "rusclothing:22834:Свитер Рассвет": {
+   "channel": "rusclothing",
+   "detected": "2026-12-23T17:24:28.371512+00:00",
+   "post_id": 22834,
+   "posted": "2026-12-20T08:42:15+00:00",
+   "price": 7000,
+   "reported": false,
+   "title": "Свитер Рассвет"
+  },
   "rusclothing:22857:Adidas Jeremy Scott Wings": {
    "channel": "rusclothing",
    "detected": "2026-12-20T15:28:53.519487+00:00",
