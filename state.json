@@ -3123,6 +3123,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8491:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-23T18:52:00.577019+00:00",
+   "post_id": 8491,
+   "posted": "2026-12-23T10:54:01+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "amahasla:6307:Лонгслив Stone Island Marina": {
    "channel": "amahasla",
    "detected": null,
@@ -11447,6 +11456,15 @@
    "price": 7500,
    "reported": true,
    "title": "Олимпийка Y-3 2008"
+  },
+  "rusclothing:22358:Подвеска Ne-Net": {
+   "channel": "rusclothing",
+   "detected": "2026-12-23T18:52:00.577019+00:00",
+   "post_id": 22358,
+   "posted": "2026-12-11T08:05:20+00:00",
+   "price": 4300,
+   "reported": false,
+   "title": "Подвеска Ne-Net"
   },
   "rusclothing:22386:Очки Gucci почти как у Face*": {
    "channel": "rusclothing",
