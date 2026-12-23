@@ -8316,6 +8316,15 @@
    "reported": true,
    "title": "Подвеска+Серьги / Браслет+Серьги Juicy Couture"
   },
+  "amahasla:7382:Парфюмерный набор Maison Margiela Memory Box": {
+   "channel": "amahasla",
+   "detected": "2026-12-23T14:17:21.719299+00:00",
+   "post_id": 7382,
+   "posted": "2026-12-23T12:03:06+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Парфюмерный набор Maison Margiela Memory Box"
+  },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
    "detected": null,
