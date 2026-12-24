@@ -11870,6 +11870,15 @@
    "price": 14000,
    "reported": true,
    "title": "Свитер Chanel Uniform"
+  },
+  "rusclothing:23116:Свитер Chanel Uniform": {
+   "channel": "rusclothing",
+   "detected": "2026-12-24T18:12:49.171605+00:00",
+   "post_id": 23116,
+   "posted": "2026-12-24T17:05:55+00:00",
+   "price": 14000,
+   "reported": false,
+   "title": "Свитер Chanel Uniform"
   }
  }
 }
