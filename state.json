@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-23",
+ "last_report_day": "2026-12-24",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -1761,7 +1761,7 @@
    "post_id": 7687,
    "posted": "2026-10-08T09:33:48+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:7699:#ПРОДАНО": {
@@ -3138,7 +3138,7 @@
    "post_id": 8491,
    "posted": "2026-12-23T10:54:01+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "amahasla:6307:Лонгслив Stone Island Marina": {
@@ -5793,7 +5793,7 @@
    "post_id": 6813,
    "posted": "2026-10-15T15:07:01+00:00",
    "price": 7490,
-   "reported": false,
+   "reported": true,
    "title": "Рюкзак Kenzo Paris"
   },
   "amahasla:6815:Зип-Худи Diesel \"Манакане Трук Клуб” early 2000s(Y2K Era)": {
@@ -7359,7 +7359,7 @@
    "post_id": 7115,
    "posted": "2026-11-22T14:54:28+00:00",
    "price": 11490,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Guess Glossy Camo"
   },
   "amahasla:7118:Пуховик Galliano": {
@@ -8322,7 +8322,7 @@
    "post_id": 7352,
    "posted": "2026-12-19T15:03:01+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:7354:Кроссовки Nike Air Force 1 Mid Off-White": {
@@ -8340,7 +8340,7 @@
    "post_id": 7369,
    "posted": "2026-12-22T07:49:01+00:00",
    "price": 17990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик 2000s Dolce & Gabbana Grey Astro"
   },
   "amahasla:7370:Пуховик Dolce & Gabbana D&G": {
@@ -8376,7 +8376,7 @@
    "post_id": 7382,
    "posted": "2026-12-23T12:03:06+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Парфюмерный набор Maison Margiela Memory Box"
   },
   "amahasla:7385:Подвеска+Серьги Juicy Couture": {
@@ -8385,7 +8385,7 @@
    "post_id": 7385,
    "posted": "2026-12-23T14:46:22+00:00",
    "price": 2990,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска+Серьги Juicy Couture"
   },
   "amahasla:7387:Пуховик Dolce & Gabbana D&G": {
@@ -8394,7 +8394,7 @@
    "post_id": 7387,
    "posted": "2026-12-23T16:46:01+00:00",
    "price": 14990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Dolce & Gabbana D&G"
   },
   "amahasla:7389:Парфюмерный набор Hermès Collection Miniatures Twilly d’Hermès, Eau des Merveilles, Un Jardin sur le Nil, Eau de Rhubarbe Écarlate": {
@@ -8403,7 +8403,7 @@
    "post_id": 7389,
    "posted": "2026-12-23T17:36:01+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Парфюмерный набор Hermès Collection Miniatures Twilly d’Hermès, Eau des Merveilles, Un Jardin sur le Nil, Eau de Rhubarbe Écarlate"
   },
   "amahasla:7390:Браслеты Juicy Couture": {
@@ -8412,7 +8412,7 @@
    "post_id": 7390,
    "posted": "2026-12-23T18:52:47+00:00",
    "price": 2990,
-   "reported": false,
+   "reported": true,
    "title": "Браслеты Juicy Couture"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -11544,7 +11544,7 @@
    "post_id": 22358,
    "posted": "2026-12-11T08:05:20+00:00",
    "price": 4300,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска Ne-Net"
   },
   "rusclothing:22386:Очки Gucci почти как у Face*": {
@@ -11823,7 +11823,7 @@
    "post_id": 22834,
    "posted": "2026-12-20T08:42:15+00:00",
    "price": 7000,
-   "reported": false,
+   "reported": true,
    "title": "Свитер Рассвет"
   },
   "rusclothing:22857:Adidas Jeremy Scott Wings": {
@@ -11868,7 +11868,7 @@
    "post_id": 23086,
    "posted": "2026-12-24T08:20:24+00:00",
    "price": 14000,
-   "reported": false,
+   "reported": true,
    "title": "Свитер Chanel Uniform"
   }
  }
