@@ -1755,6 +1755,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:7687:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-24T09:03:26.032911+00:00",
+   "post_id": 7687,
+   "posted": "2026-10-08T09:33:48+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:7699:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": "2026-12-18T14:23:41.629017+00:00",
@@ -11843,6 +11852,15 @@
    "price": 16000,
    "reported": true,
    "title": "Кеды Valentino Undercover Open Rockstud «Kissing Couple» F/W19"
+  },
+  "rusclothing:23086:Свитер Chanel Uniform": {
+   "channel": "rusclothing",
+   "detected": "2026-12-24T09:03:26.032911+00:00",
+   "post_id": 23086,
+   "posted": "2026-12-24T08:20:24+00:00",
+   "price": 14000,
+   "reported": false,
+   "title": "Свитер Chanel Uniform"
   }
  }
 }
