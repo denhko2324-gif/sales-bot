@@ -8118,6 +8118,15 @@
    "reported": true,
    "title": "Кроссовки Valentino Garavani Open Skate"
   },
+  "amahasla:7285:Кеды Vivienne Westwood Plimsoll Leather High-Top": {
+   "channel": "amahasla",
+   "detected": "2026-12-24T22:57:01.600346+00:00",
+   "post_id": 7285,
+   "posted": "2026-12-12T16:55:09+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Кеды Vivienne Westwood Plimsoll Leather High-Top"
+  },
   "amahasla:7286:Бомбер Diesel W-Burkisk Alaska": {
    "channel": "amahasla",
    "detected": "2026-12-13T22:45:46.722910+00:00",
@@ -8379,6 +8388,15 @@
    "reported": true,
    "title": "Парфюмерный набор Maison Margiela Memory Box"
   },
+  "amahasla:7384:Пуховик Dolce & Gabbana D&G Alaska": {
+   "channel": "amahasla",
+   "detected": "2026-12-24T22:57:01.600346+00:00",
+   "post_id": 7384,
+   "posted": "2026-12-23T14:21:01+00:00",
+   "price": 37990,
+   "reported": false,
+   "title": "Пуховик Dolce & Gabbana D&G Alaska"
+  },
   "amahasla:7385:Подвеска+Серьги Juicy Couture": {
    "channel": "amahasla",
    "detected": "2026-12-24T11:29:08.860819+00:00",
@@ -8414,6 +8432,24 @@
    "price": 2990,
    "reported": true,
    "title": "Браслеты Juicy Couture"
+  },
+  "amahasla:7396:Парфюмерный набор Hermès The Miniature Discovery Set Barénia, Twilly d’Hermès, Un Jardin sur le Nil, Eau des Merveilles": {
+   "channel": "amahasla",
+   "detected": "2026-12-24T22:57:01.600346+00:00",
+   "post_id": 7396,
+   "posted": "2026-12-24T12:04:14+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Парфюмерный набор Hermès The Miniature Discovery Set Barénia, Twilly d’Hermès, Un Jardin sur le Nil, Eau des Merveilles"
+  },
+  "amahasla:7398:Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, On A Date, By the Fireplace": {
+   "channel": "amahasla",
+   "detected": "2026-12-24T22:57:01.600346+00:00",
+   "post_id": 7398,
+   "posted": "2026-12-24T14:16:01+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, On A Date, By the Fireplace"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
@@ -11888,6 +11924,15 @@
    "price": 14000,
    "reported": false,
    "title": "Свитер Chanel Uniform"
+  },
+  "rusclothing:23121:Кошелек Dolce Gabbana": {
+   "channel": "rusclothing",
+   "detected": "2026-12-24T22:57:01.600346+00:00",
+   "post_id": 23121,
+   "posted": "2026-12-24T18:12:28+00:00",
+   "price": 3500,
+   "reported": false,
+   "title": "Кошелек Dolce Gabbana"
   }
  }
 }
