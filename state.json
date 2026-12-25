@@ -12014,6 +12014,15 @@
    "price": 3500,
    "reported": true,
    "title": "Кошелек Dolce Gabbana"
+  },
+  "rusclothing:23156:Браслет Alexander Mcqueen MCQ": {
+   "channel": "rusclothing",
+   "detected": "2026-12-25T20:01:36.172636+00:00",
+   "post_id": 23156,
+   "posted": "2026-12-25T17:05:07+00:00",
+   "price": 9000,
+   "reported": false,
+   "title": "Браслет Alexander Mcqueen MCQ"
   }
  }
 }
