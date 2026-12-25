@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-24",
+ "last_report_day": "2026-12-25",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2094,7 +2094,7 @@
    "post_id": 7944,
    "posted": "2026-11-05T10:00:59+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:7948:#ПРОДАНО": {
@@ -2553,7 +2553,7 @@
    "post_id": 8105,
    "posted": "2026-11-21T09:19:34+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8108:#ПРОДАНО": {
@@ -2724,7 +2724,7 @@
    "post_id": 8180,
    "posted": "2026-11-26T16:50:04+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8185:#ПРОДАНО": {
@@ -8151,7 +8151,7 @@
    "post_id": 7285,
    "posted": "2026-12-12T16:55:09+00:00",
    "price": 11990,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Vivienne Westwood Plimsoll Leather High-Top"
   },
   "amahasla:7286:Бомбер Diesel W-Burkisk Alaska": {
@@ -8421,7 +8421,7 @@
    "post_id": 7384,
    "posted": "2026-12-23T14:21:01+00:00",
    "price": 37990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Dolce & Gabbana D&G Alaska"
   },
   "amahasla:7385:Подвеска+Серьги Juicy Couture": {
@@ -8466,7 +8466,7 @@
    "post_id": 7396,
    "posted": "2026-12-24T12:04:14+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Парфюмерный набор Hermès The Miniature Discovery Set Barénia, Twilly d’Hermès, Un Jardin sur le Nil, Eau des Merveilles"
   },
   "amahasla:7398:Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, On A Date, By the Fireplace": {
@@ -8475,7 +8475,7 @@
    "post_id": 7398,
    "posted": "2026-12-24T14:16:01+00:00",
    "price": 8990,
-   "reported": false,
+   "reported": true,
    "title": "Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, On A Date, By the Fireplace"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -11877,7 +11877,7 @@
    "post_id": 22816,
    "posted": "2026-12-19T15:00:15+00:00",
    "price": 3500,
-   "reported": false,
+   "reported": true,
    "title": "Подарочный набор для создания браслетов Juicy Couture"
   },
   "rusclothing:22818:Свитер Chanel Uniform": {
@@ -11931,7 +11931,7 @@
    "post_id": 23032,
    "posted": "2026-12-23T06:20:21+00:00",
    "price": 15000,
-   "reported": false,
+   "reported": true,
    "title": "Кеды Valentino Open"
   },
   "rusclothing:23040:Кеды Valentino Undercover Open Rockstud «Kissing Couple» F/W19": {
@@ -11958,7 +11958,7 @@
    "post_id": 23116,
    "posted": "2026-12-24T17:05:55+00:00",
    "price": 14000,
-   "reported": false,
+   "reported": true,
    "title": "Свитер Chanel Uniform"
   },
   "rusclothing:23121:Кошелек Dolce Gabbana": {
@@ -11967,7 +11967,7 @@
    "post_id": 23121,
    "posted": "2026-12-24T18:12:28+00:00",
    "price": 3500,
-   "reported": false,
+   "reported": true,
    "title": "Кошелек Dolce Gabbana"
   }
  }
