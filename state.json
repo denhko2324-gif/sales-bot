@@ -2718,6 +2718,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8180:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-25T09:58:04.083266+00:00",
+   "post_id": 8180,
+   "posted": "2026-11-26T16:50:04+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8185:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": null,
@@ -11915,6 +11924,15 @@
    "price": 5500,
    "reported": true,
    "title": "Ремень Dolce Gabbana"
+  },
+  "rusclothing:23032:Кеды Valentino Open": {
+   "channel": "rusclothing",
+   "detected": "2026-12-25T09:58:04.083266+00:00",
+   "post_id": 23032,
+   "posted": "2026-12-23T06:20:21+00:00",
+   "price": 15000,
+   "reported": false,
+   "title": "Кеды Valentino Open"
   },
   "rusclothing:23040:Кеды Valentino Undercover Open Rockstud «Kissing Couple» F/W19": {
    "channel": "rusclothing",
