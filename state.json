@@ -11538,6 +11538,15 @@
    "reported": true,
    "title": "Isabel Marant Converse High"
   },
+  "rusclothing:22245:Шуба Moschino H&M Jeremy Scott": {
+   "channel": "rusclothing",
+   "detected": "2026-12-25T16:16:42.551883+00:00",
+   "post_id": 22245,
+   "posted": "2026-12-08T20:34:06+00:00",
+   "price": 15000,
+   "reported": false,
+   "title": "Шуба Moschino H&M Jeremy Scott"
+  },
   "rusclothing:22297:Подвеска Juicy Couture ✡️": {
    "channel": "rusclothing",
    "detected": "2026-12-09T18:55:16.148413+00:00",
@@ -11960,6 +11969,24 @@
    "price": 14000,
    "reported": true,
    "title": "Свитер Chanel Uniform"
+  },
+  "rusclothing:23110:Крест Givenchy 1990": {
+   "channel": "rusclothing",
+   "detected": "2026-12-25T16:16:42.551883+00:00",
+   "post_id": 23110,
+   "posted": "2026-12-24T15:40:37+00:00",
+   "price": 33000,
+   "reported": false,
+   "title": "Крест Givenchy 1990"
+  },
+  "rusclothing:23115:Крест Givenchy 1990 Состояние отличное Длина цепи - 76 см (можно сложить вдвое) Цена: (на руках) Связь: @givemegosharubchinskiyда, мне тоже очень нравится этот крест": {
+   "channel": "rusclothing",
+   "detected": "2026-12-25T16:16:42.551883+00:00",
+   "post_id": 23115,
+   "posted": "2026-12-24T16:14:03+00:00",
+   "price": 33000,
+   "reported": false,
+   "title": "Крест Givenchy 1990 Состояние отличное Длина цепи - 76 см (можно сложить вдвое) Цена: (на руках) Связь: @givemegosharubchinskiyда, мне тоже очень нравится этот крест"
   },
   "rusclothing:23116:Свитер Chanel Uniform": {
    "channel": "rusclothing",
