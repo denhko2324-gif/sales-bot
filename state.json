@@ -12087,6 +12087,15 @@
    "reported": true,
    "title": "Кошелек Dolce Gabbana"
   },
+  "rusclothing:23154:Браслет Jean Paul Gaultier": {
+   "channel": "rusclothing",
+   "detected": "2026-12-26T12:51:11.514002+00:00",
+   "post_id": 23154,
+   "posted": "2026-12-25T16:10:34+00:00",
+   "price": 7000,
+   "reported": false,
+   "title": "Браслет Jean Paul Gaultier"
+  },
   "rusclothing:23156:Браслет Alexander Mcqueen MCQ": {
    "channel": "rusclothing",
    "detected": "2026-12-25T20:01:36.172636+00:00",
