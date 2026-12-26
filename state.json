@@ -12077,6 +12077,15 @@
    "price": 9000,
    "reported": false,
    "title": "Браслет Alexander Mcqueen MCQ"
+  },
+  "rusclothing:23175:Крест Gucci": {
+   "channel": "rusclothing",
+   "detected": "2026-12-26T09:27:19.701193+00:00",
+   "post_id": 23175,
+   "posted": "2026-12-26T09:10:29+00:00",
+   "price": 25000,
+   "reported": false,
+   "title": "Крест Gucci"
   }
  }
 }
