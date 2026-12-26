@@ -4707,6 +4707,15 @@
    "reported": true,
    "title": "Поло Raf Simons x Fred Perry"
   },
+  "amahasla:6596:Свитшот Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-26T00:35:32.965359+00:00",
+   "post_id": 6596,
+   "posted": "2026-09-20T09:29:42+00:00",
+   "price": 13490,
+   "reported": false,
+   "title": "Свитшот Stone Island"
+  },
   "amahasla:6597:Свитшот Stone Island Pocket": {
    "channel": "amahasla",
    "detected": "2026-12-08T08:10:14.733153+00:00",
@@ -7695,6 +7704,15 @@
    "reported": true,
    "title": "Кроссовки Jimmy Choo Double High"
   },
+  "amahasla:7186:Кроссовки END. x Mastermind Japan x Vans Sk8-Hi White": {
+   "channel": "amahasla",
+   "detected": "2026-12-26T00:35:32.965359+00:00",
+   "post_id": 7186,
+   "posted": "2026-11-30T12:08:32+00:00",
+   "price": 16990,
+   "reported": false,
+   "title": "Кроссовки END. x Mastermind Japan x Vans Sk8-Hi White"
+  },
   "amahasla:7187:Зип-Худи CP Company": {
    "channel": "amahasla",
    "detected": "2026-12-19T21:19:03.851905+00:00",
@@ -8486,6 +8504,33 @@
    "price": 8990,
    "reported": true,
    "title": "Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, On A Date, By the Fireplace"
+  },
+  "amahasla:7401:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
+   "channel": "amahasla",
+   "detected": "2026-12-26T00:35:32.965359+00:00",
+   "post_id": 7401,
+   "posted": "2026-12-24T17:15:07+00:00",
+   "price": 10490,
+   "reported": false,
+   "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
+  },
+  "amahasla:7403:Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»": {
+   "channel": "amahasla",
+   "detected": "2026-12-26T00:35:32.965359+00:00",
+   "post_id": 7403,
+   "posted": "2026-12-25T07:45:07+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
+  },
+  "amahasla:7408:Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, Autumn Vibes, By the Fireplace": {
+   "channel": "amahasla",
+   "detected": "2026-12-26T00:35:32.965359+00:00",
+   "post_id": 7408,
+   "posted": "2026-12-25T14:00:22+00:00",
+   "price": 7290,
+   "reported": false,
+   "title": "Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, Autumn Vibes, By the Fireplace"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
