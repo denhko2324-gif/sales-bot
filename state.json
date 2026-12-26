@@ -11673,6 +11673,15 @@
    "reported": true,
    "title": "Олимпийка Y-3 2008"
   },
+  "rusclothing:22346:Подвеска D&G": {
+   "channel": "rusclothing",
+   "detected": "2026-12-26T10:36:53.736429+00:00",
+   "post_id": 22346,
+   "posted": "2026-12-10T17:43:54+00:00",
+   "price": 10000,
+   "reported": false,
+   "title": "Подвеска D&G"
+  },
   "rusclothing:22358:Подвеска Ne-Net": {
    "channel": "rusclothing",
    "detected": "2026-12-23T18:52:00.577019+00:00",
@@ -12075,6 +12084,15 @@
    "post_id": 23156,
    "posted": "2026-12-25T17:05:07+00:00",
    "price": 9000,
+   "reported": false,
+   "title": "Браслет Alexander Mcqueen MCQ"
+  },
+  "rusclothing:23158:Браслет Alexander Mcqueen MCQ": {
+   "channel": "rusclothing",
+   "detected": "2026-12-26T10:36:53.736429+00:00",
+   "post_id": 23158,
+   "posted": "2026-12-25T17:41:01+00:00",
+   "price": 6000,
    "reported": false,
    "title": "Браслет Alexander Mcqueen MCQ"
   },
