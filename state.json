@@ -15,7 +15,7 @@
   "aktunosell"
  ],
  "init_sold": true,
- "last_report_day": "2026-12-25",
+ "last_report_day": "2026-12-26",
  "offset": 238070939,
  "sold": {
   "20687:Хайтопы Giuseppe Zanotti": {
@@ -2733,7 +2733,7 @@
    "post_id": 8181,
    "posted": "2026-11-26T17:35:01+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8185:#ПРОДАНО": {
@@ -3174,7 +3174,7 @@
    "post_id": 8478,
    "posted": "2026-12-21T13:43:52+00:00",
    "price": null,
-   "reported": false,
+   "reported": true,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8491:#ПРОДАНО": {
@@ -4722,7 +4722,7 @@
    "post_id": 6596,
    "posted": "2026-09-20T09:29:42+00:00",
    "price": 13490,
-   "reported": false,
+   "reported": true,
    "title": "Свитшот Stone Island"
   },
   "amahasla:6597:Свитшот Stone Island Pocket": {
@@ -7719,7 +7719,7 @@
    "post_id": 7186,
    "posted": "2026-11-30T12:08:32+00:00",
    "price": 16990,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки END. x Mastermind Japan x Vans Sk8-Hi White"
   },
   "amahasla:7187:Зип-Худи CP Company": {
@@ -8520,7 +8520,7 @@
    "post_id": 7401,
    "posted": "2026-12-24T17:15:07+00:00",
    "price": 10490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
   "amahasla:7403:Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»": {
@@ -8529,7 +8529,7 @@
    "post_id": 7403,
    "posted": "2026-12-25T07:45:07+00:00",
    "price": 11490,
-   "reported": false,
+   "reported": true,
    "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
   },
   "amahasla:7408:Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, Autumn Vibes, By the Fireplace": {
@@ -8538,7 +8538,7 @@
    "post_id": 7408,
    "posted": "2026-12-25T14:00:22+00:00",
    "price": 7290,
-   "reported": false,
+   "reported": true,
    "title": "Парфюмерный набор Maison Margiela Lazy Sunday Morning, Jazz Club, Autumn Vibes, By the Fireplace"
   },
   "amahasla:7412:Пуховик Diesel": {
@@ -8547,7 +8547,7 @@
    "post_id": 7412,
    "posted": "2026-12-26T07:21:01+00:00",
    "price": 9990,
-   "reported": false,
+   "reported": true,
    "title": "Пуховик Diesel"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
@@ -11616,7 +11616,7 @@
    "post_id": 22245,
    "posted": "2026-12-08T20:34:06+00:00",
    "price": 15000,
-   "reported": false,
+   "reported": true,
    "title": "Шуба Moschino H&M Jeremy Scott"
   },
   "rusclothing:22297:Подвеска Juicy Couture ✡️": {
@@ -11688,7 +11688,7 @@
    "post_id": 22346,
    "posted": "2026-12-10T17:43:54+00:00",
    "price": 10000,
-   "reported": false,
+   "reported": true,
    "title": "Подвеска D&G"
   },
   "rusclothing:22358:Подвеска Ne-Net": {
@@ -11994,7 +11994,7 @@
    "post_id": 22844,
    "posted": "2026-12-20T10:50:10+00:00",
    "price": 13000,
-   "reported": false,
+   "reported": true,
    "title": "Giuseppe Zanotti High FW15"
   },
   "rusclothing:22857:Adidas Jeremy Scott Wings": {
@@ -12057,7 +12057,7 @@
    "post_id": 23110,
    "posted": "2026-12-24T15:40:37+00:00",
    "price": 33000,
-   "reported": false,
+   "reported": true,
    "title": "Крест Givenchy 1990"
   },
   "rusclothing:23115:Крест Givenchy 1990 Состояние отличное Длина цепи - 76 см (можно сложить вдвое) Цена: (на руках) Связь: @givemegosharubchinskiyда, мне тоже очень нравится этот крест": {
@@ -12066,7 +12066,7 @@
    "post_id": 23115,
    "posted": "2026-12-24T16:14:03+00:00",
    "price": 33000,
-   "reported": false,
+   "reported": true,
    "title": "Крест Givenchy 1990 Состояние отличное Длина цепи - 76 см (можно сложить вдвое) Цена: (на руках) Связь: @givemegosharubchinskiyда, мне тоже очень нравится этот крест"
   },
   "rusclothing:23116:Свитер Chanel Uniform": {
@@ -12093,7 +12093,7 @@
    "post_id": 23154,
    "posted": "2026-12-25T16:10:34+00:00",
    "price": 7000,
-   "reported": false,
+   "reported": true,
    "title": "Браслет Jean Paul Gaultier"
   },
   "rusclothing:23156:Браслет Alexander Mcqueen MCQ": {
@@ -12102,7 +12102,7 @@
    "post_id": 23156,
    "posted": "2026-12-25T17:05:07+00:00",
    "price": 9000,
-   "reported": false,
+   "reported": true,
    "title": "Браслет Alexander Mcqueen MCQ"
   },
   "rusclothing:23158:Браслет Alexander Mcqueen MCQ": {
@@ -12111,7 +12111,7 @@
    "post_id": 23158,
    "posted": "2026-12-25T17:41:01+00:00",
    "price": 6000,
-   "reported": false,
+   "reported": true,
    "title": "Браслет Alexander Mcqueen MCQ"
   },
   "rusclothing:23175:Крест Gucci": {
@@ -12120,7 +12120,7 @@
    "post_id": 23175,
    "posted": "2026-12-26T09:10:29+00:00",
    "price": 25000,
-   "reported": false,
+   "reported": true,
    "title": "Крест Gucci"
   }
  }
