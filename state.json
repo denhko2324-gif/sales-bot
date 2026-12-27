@@ -3186,6 +3186,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8495:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-27T17:28:15.355555+00:00",
+   "post_id": 8495,
+   "posted": "2026-12-24T12:58:18+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "amahasla:6307:Лонгслив Stone Island Marina": {
    "channel": "amahasla",
    "detected": null,
@@ -8586,6 +8595,15 @@
    "reported": false,
    "title": "Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”"
   },
+  "amahasla:7425:Зип-Худи Polo Ralph Lauren USA": {
+   "channel": "amahasla",
+   "detected": "2026-12-27T17:28:15.355555+00:00",
+   "post_id": 7425,
+   "posted": "2026-12-27T08:39:01+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Зип-Худи Polo Ralph Lauren USA"
+  },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
    "detected": null,
@@ -12158,6 +12176,15 @@
    "price": 25000,
    "reported": true,
    "title": "Крест Gucci"
+  },
+  "rusclothing:23203:Крест Dolce Gabbana": {
+   "channel": "rusclothing",
+   "detected": "2026-12-27T17:28:15.355555+00:00",
+   "post_id": 23203,
+   "posted": "2026-12-26T14:24:01+00:00",
+   "price": 28000,
+   "reported": false,
+   "title": "Крест Dolce Gabbana"
   }
  }
 }
