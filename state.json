@@ -3195,6 +3195,15 @@
    "reported": false,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8521:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-27T21:32:06.851577+00:00",
+   "post_id": 8521,
+   "posted": "2026-12-27T15:36:45+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "amahasla:6307:Лонгслив Stone Island Marina": {
    "channel": "amahasla",
    "detected": null,
@@ -8442,6 +8451,15 @@
    "reported": true,
    "title": "Бомбер Diesel W-Burkisk Alaska"
   },
+  "amahasla:7374:Подвеска+Серьги / Браслет+Серьги Juicy Couture": {
+   "channel": "amahasla",
+   "detected": "2026-12-27T21:32:06.851577+00:00",
+   "post_id": 7374,
+   "posted": "2026-12-22T13:40:14+00:00",
+   "price": 2990,
+   "reported": false,
+   "title": "Подвеска+Серьги / Браслет+Серьги Juicy Couture"
+  },
   "amahasla:7378:Подвеска+Серьги / Браслет+Серьги Juicy Couture": {
    "channel": "amahasla",
    "detected": "2026-12-23T09:24:48.061170+00:00",
@@ -11772,6 +11790,15 @@
    "reported": true,
    "title": "Подвеска Givenchy Parfums"
   },
+  "rusclothing:22399:Джинсы John Galliano Paint": {
+   "channel": "rusclothing",
+   "detected": "2026-12-27T21:32:06.851577+00:00",
+   "post_id": 22399,
+   "posted": "2026-12-11T20:16:26+00:00",
+   "price": 7000,
+   "reported": false,
+   "title": "Джинсы John Galliano Paint"
+  },
   "rusclothing:22433:Браслет Isabel Marant H&M": {
    "channel": "rusclothing",
    "detected": "2026-12-14T06:33:30.405149+00:00",
@@ -12060,6 +12087,15 @@
    "reported": true,
    "title": "Adidas Jeremy Scott Wings"
   },
+  "rusclothing:22934:Хайтопы Jimmy Choo": {
+   "channel": "rusclothing",
+   "detected": "2026-12-27T21:32:06.851577+00:00",
+   "post_id": 22934,
+   "posted": "2026-12-21T15:50:00+00:00",
+   "price": 14000,
+   "reported": false,
+   "title": "Хайтопы Jimmy Choo"
+  },
   "rusclothing:22981:Футболка D&G 2000’s": {
    "channel": "rusclothing",
    "detected": "2026-12-23T13:18:30.131962+00:00",
@@ -12167,6 +12203,15 @@
    "price": 6000,
    "reported": true,
    "title": "Браслет Alexander Mcqueen MCQ"
+  },
+  "rusclothing:23159:Подвеска D&G": {
+   "channel": "rusclothing",
+   "detected": "2026-12-27T21:32:06.851577+00:00",
+   "post_id": 23159,
+   "posted": "2026-12-25T19:20:29+00:00",
+   "price": 7000,
+   "reported": false,
+   "title": "Подвеска D&G"
   },
   "rusclothing:23175:Крест Gucci": {
    "channel": "rusclothing",
