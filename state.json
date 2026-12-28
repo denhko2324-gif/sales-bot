@@ -1944,6 +1944,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:7818:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-28T19:28:53.789861+00:00",
+   "post_id": 7818,
+   "posted": "2026-10-18T12:28:15+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:7824:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": null,
@@ -3177,6 +3186,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8481:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-28T19:28:53.789861+00:00",
+   "post_id": 8481,
+   "posted": "2026-12-21T15:58:15+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8491:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": "2026-12-23T18:52:00.577019+00:00",
@@ -3191,6 +3209,15 @@
    "detected": "2026-12-27T17:28:15.355555+00:00",
    "post_id": 8495,
    "posted": "2026-12-24T12:58:18+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8508:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-28T19:28:53.789861+00:00",
+   "post_id": 8508,
+   "posted": "2026-12-25T12:56:15+00:00",
    "price": null,
    "reported": false,
    "title": "#ПРОДАНО"
@@ -11115,6 +11142,15 @@
    "reported": true,
    "title": "Maison margiela replica paint"
   },
+  "gekonstore:3982:Регбийка Gant Usa flag vintage": {
+   "channel": "gekonstore",
+   "detected": "2026-12-28T19:28:53.789861+00:00",
+   "post_id": 3982,
+   "posted": "2026-12-28T13:31:02+00:00",
+   "price": 4000,
+   "reported": false,
+   "title": "Регбийка Gant Usa flag vintage"
+  },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
    "channel": "passageekb",
    "detected": null,
@@ -12222,6 +12258,15 @@
    "reported": true,
    "title": "Кошелек Dolce Gabbana"
   },
+  "rusclothing:23142:Шарф Hysteric Glamour": {
+   "channel": "rusclothing",
+   "detected": "2026-12-28T19:28:53.789861+00:00",
+   "post_id": 23142,
+   "posted": "2026-12-25T10:34:01+00:00",
+   "price": 7000,
+   "reported": false,
+   "title": "Шарф Hysteric Glamour"
+  },
   "rusclothing:23154:Браслет Jean Paul Gaultier": {
    "channel": "rusclothing",
    "detected": "2026-12-26T12:51:11.514002+00:00",
@@ -12275,6 +12320,24 @@
    "price": 28000,
    "reported": false,
    "title": "Крест Dolce Gabbana"
+  },
+  "rusclothing:23226:Очки Gucci почти как у Face*": {
+   "channel": "rusclothing",
+   "detected": "2026-12-28T19:28:53.789861+00:00",
+   "post_id": 23226,
+   "posted": "2026-12-27T07:08:01+00:00",
+   "price": 21000,
+   "reported": false,
+   "title": "Очки Gucci почти как у Face*"
+  },
+  "rusclothing:23285:Кеды Vetements S/S 2018": {
+   "channel": "rusclothing",
+   "detected": "2026-12-28T19:28:53.789861+00:00",
+   "post_id": 23285,
+   "posted": "2026-12-28T14:05:35+00:00",
+   "price": 6500,
+   "reported": false,
+   "title": "Кеды Vetements S/S 2018"
   }
  }
 }
