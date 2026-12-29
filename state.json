@@ -8793,6 +8793,15 @@
    "reported": false,
    "title": "1"
   },
+  "amahasla:7457:10": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T22:52:28.674624+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "10"
+  },
   "amahasla:7457:2": {
    "channel": "amahasla",
    "detected": "2026-12-29T17:44:01.728660+00:00",
@@ -11313,6 +11322,15 @@
    "reported": false,
    "title": "Регбийка Gant Usa flag vintage"
   },
+  "gekonstore:3984:Nike X Comme Des Garcons CDG": {
+   "channel": "gekonstore",
+   "detected": "2026-12-29T22:52:28.674624+00:00",
+   "post_id": 3984,
+   "posted": "2026-12-28T15:00:01+00:00",
+   "price": 19500,
+   "reported": false,
+   "title": "Nike X Comme Des Garcons CDG"
+  },
   "passageekb:2397:Решили больше не писать SOLD после продажи товара, чтобы не засорять канал": {
    "channel": "passageekb",
    "detected": null,
@@ -12284,6 +12302,15 @@
    "price": 14000,
    "reported": true,
    "title": "Зимние Giuseppe Zanotti Camo"
+  },
+  "rusclothing:22796:Подвеска Dolce & Gabbana": {
+   "channel": "rusclothing",
+   "detected": "2026-12-29T22:52:28.674624+00:00",
+   "post_id": 22796,
+   "posted": "2026-12-19T10:25:04+00:00",
+   "price": 27000,
+   "reported": false,
+   "title": "Подвеска Dolce & Gabbana"
   },
   "rusclothing:22816:Подарочный набор для создания браслетов Juicy Couture": {
    "channel": "rusclothing",
