@@ -3231,6 +3231,15 @@
    "reported": false,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8536:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 8536,
+   "posted": "2026-12-28T18:59:03+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "amahasla:6307:Лонгслив Stone Island Marina": {
    "channel": "amahasla",
    "detected": null,
@@ -5139,6 +5148,15 @@
    "reported": true,
    "title": "Пуховик Emporio Armani"
   },
+  "amahasla:6680:Пуховик Dolce & Gabbana Logo": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 6680,
+   "posted": "2026-09-30T15:41:01+00:00",
+   "price": 15990,
+   "reported": false,
+   "title": "Пуховик Dolce & Gabbana Logo"
+  },
   "amahasla:6682:Кроссовки Giuseppe Zanotti Black Leather Double Buckle High Top": {
    "channel": "amahasla",
    "detected": null,
@@ -5921,6 +5939,15 @@
    "price": 7990,
    "reported": true,
    "title": "Зип-Худи Adidas Y-3 Yohji Yamamoto"
+  },
+  "amahasla:6819:Шапка Alexander Wang x H&M": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 6819,
+   "posted": "2026-10-16T12:41:01+00:00",
+   "price": 5490,
+   "reported": false,
+   "title": "Шапка Alexander Wang x H&M"
   },
   "amahasla:6820:Рюкзак Eastpak x Jean Paul Gaultier": {
    "channel": "amahasla",
@@ -6813,6 +6840,15 @@
    "reported": true,
    "title": "Пуховик Polo Ralph Lauren"
   },
+  "amahasla:6985:Пуховик Calvin Klein cK": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 6985,
+   "posted": "2026-11-07T09:47:01+00:00",
+   "price": 11490,
+   "reported": false,
+   "title": "Пуховик Calvin Klein cK"
+  },
   "amahasla:6986:Бомбер Diesel W-Burkisk Alaska": {
    "channel": "amahasla",
    "detected": null,
@@ -7019,6 +7055,15 @@
    "price": 12490,
    "reported": true,
    "title": "Кроссовки Adidas Jeremy Scott x Superstar “Money”"
+  },
+  "amahasla:7023:Пуховик Tommy Hilfiger": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7023,
+   "posted": "2026-11-11T14:35:11+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Пуховик Tommy Hilfiger"
   },
   "amahasla:7025:Бомбер Diesel W-Burkisk Alaska": {
    "channel": "amahasla",
@@ -7576,6 +7621,15 @@
    "posted": "2026-11-26T08:05:10+00:00",
    "price": 7490,
    "reported": true,
+   "title": "Худи Dolce & Gabbana"
+  },
+  "amahasla:7155:Худи Dolce & Gabbana": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7155,
+   "posted": "2026-11-26T10:10:08+00:00",
+   "price": 8490,
+   "reported": false,
    "title": "Худи Dolce & Gabbana"
   },
   "amahasla:7156:Свитшот Diesel Zipped": {
@@ -8442,6 +8496,15 @@
    "reported": true,
    "title": "Пуховик JustCavalli"
   },
+  "amahasla:7339:Кроссовки Nike x Undercover Air Force 1 Low SP": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7339,
+   "posted": "2026-12-18T13:02:01+00:00",
+   "price": 7990,
+   "reported": false,
+   "title": "Кроссовки Nike x Undercover Air Force 1 Low SP"
+  },
   "amahasla:7349:Зип-Худи Stone Island": {
    "channel": "amahasla",
    "detected": "2026-12-19T21:19:03.851905+00:00",
@@ -8531,6 +8594,15 @@
    "price": 2990,
    "reported": true,
    "title": "Подвеска+Серьги / Браслет+Серьги Juicy Couture"
+  },
+  "amahasla:7380:Сумка Vivienne Westwood Slim Square": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7380,
+   "posted": "2026-12-23T09:14:01+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Сумка Vivienne Westwood Slim Square"
   },
   "amahasla:7382:Парфюмерный набор Maison Margiela Memory Box": {
    "channel": "amahasla",
@@ -8667,6 +8739,15 @@
    "reported": false,
    "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
   },
+  "amahasla:7416:Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7416,
+   "posted": "2026-12-26T12:51:01+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»"
+  },
   "amahasla:7421:Кроссовки Billie Eilish x Nike Air Force 1 ‘07 SP “Sequoia”": {
    "channel": "amahasla",
    "detected": "2026-12-27T04:40:46.970134+00:00",
@@ -8693,6 +8774,78 @@
    "price": 15990,
    "reported": false,
    "title": "Кроссовки Versus Versace Lion-Head High-Top"
+  },
+  "amahasla:7434:Худи Dolce & Gabbana D&G Freddie Mercury": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7434,
+   "posted": "2026-12-27T15:10:07+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "Худи Dolce & Gabbana D&G Freddie Mercury"
+  },
+  "amahasla:7457:1": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 10990,
+   "reported": false,
+   "title": "1"
+  },
+  "amahasla:7457:2": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 6990,
+   "reported": false,
+   "title": "2"
+  },
+  "amahasla:7457:3": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 6990,
+   "reported": false,
+   "title": "3"
+  },
+  "amahasla:7457:5": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "5"
+  },
+  "amahasla:7457:6": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 4990,
+   "reported": false,
+   "title": "6"
+  },
+  "amahasla:7457:8": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 6900,
+   "reported": false,
+   "title": "8"
+  },
+  "amahasla:7457:9": {
+   "channel": "amahasla",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "9"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
@@ -11124,6 +11277,15 @@
    "reported": true,
    "title": "Куртка Dolce & Gabbana"
   },
+  "gekonstore:3950:Nike X Comme Des Garcons CDG": {
+   "channel": "gekonstore",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 3950,
+   "posted": "2026-12-11T15:01:04+00:00",
+   "price": 35000,
+   "reported": false,
+   "title": "Nike X Comme Des Garcons CDG"
+  },
   "gekonstore:3964:Пуховик C.P Company FGF Goggle Down Jacket": {
    "channel": "gekonstore",
    "detected": "2026-12-21T15:23:15.892425+00:00",
@@ -12330,6 +12492,15 @@
    "reported": false,
    "title": "Очки Gucci почти как у Face*"
   },
+  "rusclothing:23271:Y-3 Yohji Super Zip Low": {
+   "channel": "rusclothing",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 23271,
+   "posted": "2026-12-28T11:19:25+00:00",
+   "price": 7500,
+   "reported": false,
+   "title": "Y-3 Yohji Super Zip Low"
+  },
   "rusclothing:23285:Кеды Vetements S/S 2018": {
    "channel": "rusclothing",
    "detected": "2026-12-28T19:28:53.789861+00:00",
@@ -12338,6 +12509,24 @@
    "price": 6500,
    "reported": false,
    "title": "Кеды Vetements S/S 2018"
+  },
+  "rusclothing:23319:Ремень Dolce Gabbana": {
+   "channel": "rusclothing",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 23319,
+   "posted": "2026-12-29T07:05:23+00:00",
+   "price": 7000,
+   "reported": false,
+   "title": "Ремень Dolce Gabbana"
+  },
+  "rusclothing:23342:Футболка Alexander Mcqueen MCQ": {
+   "channel": "rusclothing",
+   "detected": "2026-12-29T17:44:01.728660+00:00",
+   "post_id": 23342,
+   "posted": "2026-12-29T12:05:06+00:00",
+   "price": 6500,
+   "reported": false,
+   "title": "Футболка Alexander Mcqueen MCQ"
   }
  }
 }
