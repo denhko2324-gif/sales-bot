@@ -3015,6 +3015,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8307:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 8307,
+   "posted": "2026-12-05T08:59:19+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8309:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": "2026-12-13T17:43:23.067423+00:00",
@@ -8847,6 +8856,15 @@
    "reported": false,
    "title": "6"
   },
+  "amahasla:7457:7": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7457,
+   "posted": "2026-12-29T15:01:47+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "7"
+  },
   "amahasla:7457:8": {
    "channel": "amahasla",
    "detected": "2026-12-29T17:44:01.728660+00:00",
@@ -8873,6 +8891,96 @@
    "price": 10990,
    "reported": false,
    "title": "PART 2 , НАЧИНАЕМ! 🙂 • 100% окупаемость каждого Mystery Box. • От 1 до 3 позиций внутри бокса. Внутри такие бренды, как: C.P. Company, Palm Angels, Dolce & Gabbana, Stone Island, Undercover, Off-White, Valentino и др. 1 - 2 - 3 - …❗️Осталось всего 3 Mystery Box в наличии ❗️"
+  },
+  "amahasla:7467:1": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "1"
+  },
+  "amahasla:7467:10": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 4990,
+   "reported": false,
+   "title": "10"
+  },
+  "amahasla:7467:11": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 4990,
+   "reported": false,
+   "title": "11"
+  },
+  "amahasla:7467:2": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 7990,
+   "reported": false,
+   "title": "2"
+  },
+  "amahasla:7467:3": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 13990,
+   "reported": false,
+   "title": "3"
+  },
+  "amahasla:7467:4": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 4990,
+   "reported": false,
+   "title": "4"
+  },
+  "amahasla:7467:5": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 8290,
+   "reported": false,
+   "title": "5"
+  },
+  "amahasla:7467:6": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 9490,
+   "reported": false,
+   "title": "6"
+  },
+  "amahasla:7467:7": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "7"
+  },
+  "amahasla:7467:9": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 4990,
+   "reported": false,
+   "title": "9"
   },
   "gekonstore:2988:Лонгслив Neighbourhood": {
    "channel": "gekonstore",
@@ -12564,6 +12672,15 @@
    "reported": false,
    "title": "Ремень Dolce Gabbana"
   },
+  "rusclothing:23332:Медведь Diesel Starbucks": {
+   "channel": "rusclothing",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 23332,
+   "posted": "2026-12-29T10:34:52+00:00",
+   "price": 5500,
+   "reported": false,
+   "title": "Медведь Diesel Starbucks"
+  },
   "rusclothing:23342:Футболка Alexander Mcqueen MCQ": {
    "channel": "rusclothing",
    "detected": "2026-12-29T17:44:01.728660+00:00",
@@ -12572,6 +12689,15 @@
    "price": 6500,
    "reported": false,
    "title": "Футболка Alexander Mcqueen MCQ"
+  },
+  "rusclothing:23363:Хайтопы Giuseppe Zanotti": {
+   "channel": "rusclothing",
+   "detected": "2026-12-30T18:08:19.242144+00:00",
+   "post_id": 23363,
+   "posted": "2026-12-29T16:14:01+00:00",
+   "price": 14500,
+   "reported": false,
+   "title": "Хайтопы Giuseppe Zanotti"
   }
  }
 }
