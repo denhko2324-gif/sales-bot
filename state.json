@@ -2502,6 +2502,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8075:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 8075,
+   "posted": "2026-11-18T16:16:07+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8079:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": null,
@@ -3157,6 +3166,15 @@
    "posted": "2026-12-11T15:53:26+00:00",
    "price": null,
    "reported": true,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8411:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 8411,
+   "posted": "2026-12-15T09:19:12+00:00",
+   "price": null,
+   "reported": false,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8413:#ПРОДАНО": {
@@ -4959,6 +4977,15 @@
    "reported": true,
    "title": "Кроссовки Adidas Jeremy Scott x Superstar “Money”"
   },
+  "amahasla:6631:Часы Jean Paul Gaultier": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 6631,
+   "posted": "2026-09-25T08:55:02+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "Часы Jean Paul Gaultier"
+  },
   "amahasla:6639:Кеды Vivienne Westwood Canvas Low-Top Orb Logo": {
    "channel": "amahasla",
    "detected": null,
@@ -5381,6 +5408,15 @@
    "price": 10990,
    "reported": true,
    "title": "Жилетка Dolce & Gabbana Glossy Vintage"
+  },
+  "amahasla:6717:Кроссовки Nike Air Force 1 Mid Off-White": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 6717,
+   "posted": "2026-10-05T06:35:08+00:00",
+   "price": 14990,
+   "reported": false,
+   "title": "Кроссовки Nike Air Force 1 Mid Off-White"
   },
   "amahasla:6718:Кеды BAPE x Adidas Superstar Vintage 'White Black' (JR2701)": {
    "channel": "amahasla",
@@ -6038,6 +6074,15 @@
    "price": 13490,
    "reported": true,
    "title": "Свитшот Stone Island"
+  },
+  "amahasla:6833:Пуховик Jordan": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 6833,
+   "posted": "2026-10-18T09:23:01+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Пуховик Jordan"
   },
   "amahasla:6834:Двусторонний Пуховик Guess Logo": {
    "channel": "amahasla",
@@ -7209,6 +7254,15 @@
    "reported": true,
    "title": "Пуховик Emporio Armani как у Friendly Thug 52 NGG"
   },
+  "amahasla:7055:Пуховик GU x Undercover": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7055,
+   "posted": "2026-11-15T16:50:09+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "Пуховик GU x Undercover"
+  },
   "amahasla:7057:Пуховик Calvin Klein Jeans": {
    "channel": "amahasla",
    "detected": "2026-11-30T21:32:43.805430+00:00",
@@ -7343,6 +7397,15 @@
    "price": 11990,
    "reported": true,
    "title": "Пуховик Armani Exchange Icon Period"
+  },
+  "amahasla:7092:Кроссовки Nike Wmns Air Force 1 LXX Serena Williams Summit": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7092,
+   "posted": "2026-11-19T15:28:01+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Кроссовки Nike Wmns Air Force 1 LXX Serena Williams Summit"
   },
   "amahasla:7093:Пуховик Guess": {
    "channel": "amahasla",
@@ -7587,6 +7650,15 @@
    "reported": true,
    "title": "Зип-Худи Dolce & Gabbana D&G"
   },
+  "amahasla:7147:Худи Dolce & Gabbana": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7147,
+   "posted": "2026-11-25T09:15:07+00:00",
+   "price": 9990,
+   "reported": false,
+   "title": "Худи Dolce & Gabbana"
+  },
   "amahasla:7148:Пуховик Armani Exchange Icon Period": {
    "channel": "amahasla",
    "detected": "2026-11-29T00:07:38.927562+00:00",
@@ -7613,6 +7685,15 @@
    "price": 9990,
    "reported": true,
    "title": "Зип-Худи C.P. Company"
+  },
+  "amahasla:7152:Лонгслив Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7152,
+   "posted": "2026-11-25T17:26:01+00:00",
+   "price": 13490,
+   "reported": false,
+   "title": "Лонгслив Stone Island"
   },
   "amahasla:7153:Пуховик GU x Undercover": {
    "channel": "amahasla",
@@ -8019,6 +8100,15 @@
    "reported": true,
    "title": "Свитшот C.P. Company"
   },
+  "amahasla:7216:Худи Stone Island": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7216,
+   "posted": "2026-12-03T18:22:01+00:00",
+   "price": 12990,
+   "reported": false,
+   "title": "Худи Stone Island"
+  },
   "amahasla:7217:Пуховик Diesel": {
    "channel": "amahasla",
    "detected": "2026-12-06T03:19:32.930058+00:00",
@@ -8162,6 +8252,15 @@
    "price": 8990,
    "reported": true,
    "title": "Кеды McQ Alexander McQueen Swallow Low Plimsoll"
+  },
+  "amahasla:7241:Кроссовки Cinzia Araia High Wrap Around": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7241,
+   "posted": "2026-12-07T09:39:01+00:00",
+   "price": 13990,
+   "reported": false,
+   "title": "Кроссовки Cinzia Araia High Wrap Around"
   },
   "amahasla:7242:Кроссовки Undercover x Nike Dunk High 1985 «Chaos Black»": {
    "channel": "amahasla",
@@ -8793,6 +8892,15 @@
    "reported": false,
    "title": "Худи Dolce & Gabbana D&G Freddie Mercury"
   },
+  "amahasla:7437:Худи C.P. Company": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7437,
+   "posted": "2026-12-27T17:43:13+00:00",
+   "price": 8990,
+   "reported": false,
+   "title": "Худи C.P. Company"
+  },
   "amahasla:7457:1": {
    "channel": "amahasla",
    "detected": "2026-12-29T17:44:01.728660+00:00",
@@ -8883,6 +8991,15 @@
    "reported": false,
    "title": "9"
   },
+  "amahasla:7459:Лонгслив Diesel «For Successful Living» Archive": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7459,
+   "posted": "2026-12-30T07:14:01+00:00",
+   "price": 8490,
+   "reported": false,
+   "title": "Лонгслив Diesel «For Successful Living» Archive"
+  },
   "amahasla:7461:PART 2 , НАЧИНАЕМ! 🙂 • 100% окупаемость каждого Mystery Box. • От 1 до 3 позиций внутри бокса. Внутри такие бренды, как: C.P. Company, Palm Angels, Dolce & Gabbana, Stone Island, Undercover, Off-White, Valentino и др. 1 - 2 - 3 - …❗️Осталось всего 3 Mystery Box в наличии ❗️": {
    "channel": "amahasla",
    "detected": "2026-12-30T10:49:18.485084+00:00",
@@ -8918,6 +9035,15 @@
    "price": 4990,
    "reported": false,
    "title": "11"
+  },
+  "amahasla:7467:12": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 4990,
+   "reported": false,
+   "title": "12"
   },
   "amahasla:7467:2": {
    "channel": "amahasla",
@@ -8972,6 +9098,15 @@
    "price": 8490,
    "reported": false,
    "title": "7"
+  },
+  "amahasla:7467:8": {
+   "channel": "amahasla",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 7467,
+   "posted": "2026-12-30T15:02:35+00:00",
+   "price": 11990,
+   "reported": false,
+   "title": "8"
   },
   "amahasla:7467:9": {
    "channel": "amahasla",
@@ -12698,6 +12833,15 @@
    "price": 14500,
    "reported": false,
    "title": "Хайтопы Giuseppe Zanotti"
+  },
+  "rusclothing:23379:Сумка Y-3 Yohji Yamamoto 2006": {
+   "channel": "rusclothing",
+   "detected": "2026-12-30T23:31:58.387662+00:00",
+   "post_id": 23379,
+   "posted": "2026-12-29T19:31:01+00:00",
+   "price": 10000,
+   "reported": false,
+   "title": "Сумка Y-3 Yohji Yamamoto 2006"
   }
  }
 }
