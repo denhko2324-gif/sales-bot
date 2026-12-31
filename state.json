@@ -2808,6 +2808,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8217:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-31T11:46:37.392663+00:00",
+   "post_id": 8217,
+   "posted": "2026-11-28T13:50:37+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8218:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": null,
@@ -3263,6 +3272,15 @@
    "detected": "2026-12-29T17:44:01.728660+00:00",
    "post_id": 8536,
    "posted": "2026-12-28T18:59:03+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8568:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2026-12-31T11:46:37.392663+00:00",
+   "post_id": 8568,
+   "posted": "2026-12-31T08:49:47+00:00",
    "price": null,
    "reported": false,
    "title": "#ПРОДАНО"
@@ -12842,6 +12860,15 @@
    "price": 10000,
    "reported": false,
    "title": "Сумка Y-3 Yohji Yamamoto 2006"
+  },
+  "rusclothing:23443:Свитер Chanel Uniform": {
+   "channel": "rusclothing",
+   "detected": "2026-12-31T11:46:37.392663+00:00",
+   "post_id": 23443,
+   "posted": "2026-12-31T05:40:14+00:00",
+   "price": 16000,
+   "reported": false,
+   "title": "Свитер Chanel Uniform"
   }
  }
 }
