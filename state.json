@@ -3168,6 +3168,15 @@
    "reported": true,
    "title": "#ПРОДАНО"
   },
+  "aktunosell:8342:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2027-01-01T21:54:16.258150+00:00",
+   "post_id": 8342,
+   "posted": "2026-12-09T10:02:37+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
   "aktunosell:8353:#ПРОДАНО": {
    "channel": "aktunosell",
    "detected": "2026-12-14T09:09:23.067305+00:00",
@@ -3229,6 +3238,24 @@
    "posted": "2026-12-20T16:31:32+00:00",
    "price": null,
    "reported": true,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8474:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2027-01-01T21:54:16.258150+00:00",
+   "post_id": 8474,
+   "posted": "2026-12-21T11:58:43+00:00",
+   "price": null,
+   "reported": false,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8476:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2027-01-01T21:54:16.258150+00:00",
+   "post_id": 8476,
+   "posted": "2026-12-21T12:37:35+00:00",
+   "price": null,
+   "reported": false,
    "title": "#ПРОДАНО"
   },
   "aktunosell:8478:#ПРОДАНО": {
@@ -3328,6 +3355,15 @@
    "posted": "2026-12-31T08:49:47+00:00",
    "price": null,
    "reported": true,
+   "title": "#ПРОДАНО"
+  },
+  "aktunosell:8572:#ПРОДАНО": {
+   "channel": "aktunosell",
+   "detected": "2027-01-01T21:54:16.258150+00:00",
+   "post_id": 8572,
+   "posted": "2026-12-31T11:10:16+00:00",
+   "price": null,
+   "reported": false,
    "title": "#ПРОДАНО"
   },
   "amahasla:6307:Лонгслив Stone Island Marina": {
@@ -9198,6 +9234,15 @@
    "reported": true,
    "title": "2"
   },
+  "amahasla:7475:4": {
+   "channel": "amahasla",
+   "detected": "2027-01-01T21:54:16.258150+00:00",
+   "post_id": 7475,
+   "posted": "2026-12-31T14:22:04+00:00",
+   "price": 11900,
+   "reported": false,
+   "title": "4"
+  },
   "amahasla:7475:5": {
    "channel": "amahasla",
    "detected": "2026-12-31T19:04:36.546004+00:00",
@@ -9206,6 +9251,15 @@
    "price": 12290,
    "reported": true,
    "title": "5"
+  },
+  "amahasla:7475:6": {
+   "channel": "amahasla",
+   "detected": "2027-01-01T21:54:16.258150+00:00",
+   "post_id": 7475,
+   "posted": "2026-12-31T14:22:04+00:00",
+   "price": 19990,
+   "reported": false,
+   "title": "6"
   },
   "amahasla:7475:7": {
    "channel": "amahasla",
